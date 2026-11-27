@@ -1,0 +1,57 @@
+[ERROR] Function setProcessScheduler failed.
+The control interface for ROS Gazebo simulation
+robot_name: g1_12dof
+[State_locomotion] policy_file_path: /home/cloud/robot/6/robocup_soccer/src/robocup_g1/unitree_guide/data/policy/motion/actor_1.mnn
+The device support i8sdot:0, support fp16:0, support i8mm: 0
+Tensors Info:
+---------------------------------
+Tensor Name: input
+  Shape: [1, 47]
+  Element Size: 47
+---------------------------------
+---------------- debug ----------------  
+[State_locomotion::loadPolicy] dt: 
+0.020
+[State_locomotion::loadPolicy] stiffness: 
+100.000
+100.000
+100.000
+150.000
+ 40.000
+ 40.000
+100.000
+100.000
+100.000
+150.000
+ 40.000
+ 40.000
+[State_locomotion::loadPolicy] damping: 
+2.000
+2.000
+2.000
+4.000
+2.000
+2.000
+2.000
+2.000
+2.000
+4.000
+2.000
+2.000
+[State_locomotion::loadPolicy] obsScaleAngularVelocity: 
+0.250
+[State_locomotion::loadPolicy] obsScaleDofPosition: 
+1.000
+[State_locomotion::loadPolicy] obsScaleDofVelocity: 
+0.050
+[State_locomotion::loadPolicy] obsScaleLastActions: 
+0.250
+[FSM] enter State_Passive
+Switched from passive to fixed stand
+Switched from fixed stand to LOCOMOTION
+[State_locomotion] enter 
+stop the controller
+[WARNING] The waitTime=2000 of function absoluteWait is not enough!
+The program has already cost 21931us.
+end
+done!

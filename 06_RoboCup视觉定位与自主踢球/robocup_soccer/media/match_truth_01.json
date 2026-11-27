@@ -1,0 +1,260 @@
+[
+  {
+    "stamp": 49.228,
+    "state": "IDLE",
+    "active": false,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false
+  },
+  {
+    "stamp": 61.808,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      1.6545616907079719,
+      -0.6397132582746614
+    ],
+    "position_error": [
+      1.3501411158068788,
+      -0.2806476464752469
+    ],
+    "heading_error": -0.6535124843743448,
+    "detour": false
+  },
+  {
+    "stamp": 72.419,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.48708499754814294,
+      -0.12092307634396225
+    ],
+    "position_error": [
+      0.02687840072943097,
+      -0.021878196392803247
+    ],
+    "heading_error": 0.002075881023137209,
+    "detour": false
+  },
+  {
+    "stamp": 72.77,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.5026094343211799,
+      -0.12155879574553985
+    ],
+    "position_error": [
+      0.04252508636474065,
+      -0.02194758771402304
+    ],
+    "heading_error": 0.0008451223981933016,
+    "detour": false
+  },
+  {
+    "stamp": 73.111,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.5023276098778555,
+      -0.11103338712072383
+    ],
+    "position_error": [
+      0.0422407273798574,
+      -0.011433886352531047
+    ],
+    "heading_error": 0.0008705682346548602,
+    "detour": false
+  },
+  {
+    "stamp": 73.21,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.5052372748955413,
+      -0.08773542694815498
+    ],
+    "position_error": [
+      0.044514457478400625,
+      0.008879714262796257
+    ],
+    "heading_error": 0.007352578813294472,
+    "detour": false
+  },
+  {
+    "stamp": 73.664,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.5052013403662212,
+      -0.09692338651807997
+    ],
+    "position_error": [
+      0.04485133751201944,
+      0.0014528040573652597
+    ],
+    "heading_error": 0.0035286743838921428,
+    "detour": false
+  },
+  {
+    "stamp": 73.964,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.5007476053448912,
+      -0.06944467915722859
+    ],
+    "position_error": [
+      0.040198369398100536,
+      0.02799453917310989
+    ],
+    "heading_error": 0.005563580880297285,
+    "detour": false
+  },
+  {
+    "stamp": 74.464,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.49336806363094227,
+      -0.07475056849713535
+    ],
+    "position_error": [
+      0.032950295070240956,
+      0.023307977247661593
+    ],
+    "heading_error": 0.00421863080484549,
+    "detour": false
+  },
+  {
+    "stamp": 74.663,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.48500280566980364,
+      -0.06993411974362213
+    ],
+    "position_error": [
+      0.02471154830196854,
+      0.02871656900581032
+    ],
+    "heading_error": 0.0029323548885291026,
+    "detour": false
+  },
+  {
+    "stamp": 75.274,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.4715690030569967,
+      -0.07793984363114743
+    ],
+    "position_error": [
+      0.011367379117854261,
+      0.021128139712494238
+    ],
+    "heading_error": 0.002025678532640518,
+    "detour": false
+  },
+  {
+    "stamp": 75.524,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.46582187464461344,
+      -0.06754544505167201
+    ],
+    "position_error": [
+      0.005479353246458819,
+      0.030865748380729464
+    ],
+    "heading_error": 0.0034526384522051493,
+    "detour": false
+  },
+  {
+    "stamp": 76.017,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.46454623757053676,
+      -0.07248932472671993
+    ],
+    "position_error": [
+      0.004255638036356797,
+      0.02616443333887607
+    ],
+    "heading_error": 0.002925686679416513,
+    "detour": false
+  },
+  {
+    "stamp": 76.369,
+    "state": "KICK",
+    "active": true,
+    "mode": "truth",
+    "attempts": 1,
+    "foot_contact": false,
+    "ball_body": [
+      0.4512451910919804,
+      -0.07574667439666669
+    ],
+    "position_error": [
+      -0.008807433282604225,
+      0.024010945894002423
+    ],
+    "heading_error": 0.0005268822615195137,
+    "detour": false
+  },
+  {
+    "stamp": 77.755,
+    "state": "VERIFY",
+    "active": true,
+    "mode": "truth",
+    "attempts": 1,
+    "foot_contact": true
+  },
+  {
+    "stamp": 81.237,
+    "state": "GOAL",
+    "active": false,
+    "mode": "truth",
+    "attempts": 1,
+    "foot_contact": true
+  }
+]

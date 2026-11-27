@@ -1,0 +1,28 @@
+# ROS build products
+**/build/
+**/devel/
+**/install/
+**/log/
+
+# Python and local environments
+**/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Raw datasets and generated training runs
+**/datasets/raw/
+**/training/runs/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# IDE and local settings
+**/.vscode/
+**/.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db

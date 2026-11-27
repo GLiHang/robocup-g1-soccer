@@ -1,0 +1,963 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using CATKIN_DEVEL_PREFIX: /tmp/soccer6-release-check/robocup_soccer/devel
+-- Using CMAKE_PREFIX_PATH: /opt/ros/noetic
+-- This workspace overlays: /opt/ros/noetic
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Found PY_em: /usr/lib/python3/dist-packages/em.py  
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /tmp/soccer6-release-check/robocup_soccer/build/test_results
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Found Threads: TRUE  
+-- Using Python nosetests: /usr/bin/nosetests3
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 12 packages in topological order:
+-- ~~  - realsense2_description
+-- ~~  - soccer_training
+-- ~~  - livox_laser_simulation
+-- ~~  - realsense_gazebo_plugin
+-- ~~  - soccer_robot
+-- ~~  - soccer_vision
+-- ~~  - unitree_legged_msgs
+-- ~~  - unitree_legged_control
+-- ~~  - g1_12dof_description
+-- ~~  - unitree_controller
+-- ~~  - unitree_gazebo
+-- ~~  - unitree_guide
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'realsense2_description'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/realsense2_description)
+-- +++ processing catkin package: 'soccer_training'
+-- ==> add_subdirectory(soccer_training)
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_training/scripts/train.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_training/scripts/validate.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_training/scripts/predict.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_training/scripts/export.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_training/scripts/setup_environment.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_training
+-- +++ processing catkin package: 'livox_laser_simulation'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/livox_laser_simulation)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.1") 
+-- Checking for module 'bullet>=2.82'
+--   Found bullet, version 2.88
+-- Found ccd: /usr/include (found suitable version "2.0", minimum required is "2.0") 
+-- Found fcl: /usr/include (found suitable version "0.5.0", minimum required is "0.3.2") 
+-- Found assimp: /usr/include (found version "5.0.0") 
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found suitable version "1.71.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- OGRE_PREFIX_WATCH changed.
+-- Checking for module 'OGRE'
+--   Found OGRE, version 1.9.0
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Found ZeroMQ: TRUE (Required is at least version "4") 
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Found UUID: TRUE  
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Found DL: TRUE  
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.68.0")  
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Found JSONCPP: TRUE  
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Found YAML: TRUE  
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Found ZIP: TRUE  
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Checking for module 'eigen3'
+--   Found eigen3, version 3.4.0
+-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+-- Found Boost: /usr/include (found suitable version "1.71.0", minimum required is "1.55.0") found components: system filesystem date_time iostreams regex 
+-- Checking for module 'flann'
+--   Found flann, version 1.9.1
+-- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+-- The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- Checking for module 'libusb-1.0'
+--   Found libusb-1.0, version 1.0.23
+-- Found USB_10: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+-- Found OpenNI: /usr/lib/libOpenNI.so  
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- Found OpenNI2: /usr/lib/libOpenNI2.so  
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+-- Found libusb-1.0: /usr/include  
+** WARNING ** io features related to libusb-1.0 will be disabled
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+-- Found Qhull: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so  
+-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- looking for PCL_COMMON
+-- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+-- looking for PCL_KDTREE
+-- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+-- looking for PCL_OCTREE
+-- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+-- looking for PCL_SEARCH
+-- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+-- looking for PCL_SAMPLE_CONSENSUS
+-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+-- looking for PCL_FILTERS
+-- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+-- looking for PCL_2D
+-- Found PCL_2D: /usr/include/pcl-1.10  
+-- looking for PCL_GEOMETRY
+-- Found PCL_GEOMETRY: /usr/include/pcl-1.10  
+-- looking for PCL_IO
+-- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+-- looking for PCL_FEATURES
+-- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+-- looking for PCL_ML
+-- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+-- looking for PCL_SEGMENTATION
+-- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+-- looking for PCL_VISUALIZATION
+-- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+-- looking for PCL_SURFACE
+-- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+-- looking for PCL_REGISTRATION
+-- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+-- looking for PCL_KEYPOINTS
+-- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+-- looking for PCL_TRACKING
+-- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+-- looking for PCL_RECOGNITION
+-- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+-- looking for PCL_STEREO
+-- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+-- looking for PCL_APPS
+-- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+-- looking for PCL_IN_HAND_SCANNER
+-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.10  
+-- looking for PCL_POINT_CLOUD_EDITOR
+-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.10  
+-- looking for PCL_OUTOFCORE
+-- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+-- looking for PCL_PEOPLE
+-- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+-- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;optimized;/usr/lib/x86_64-linux-gnu/libboost_system.so.1.71.0;debug;/usr/lib/x86_64-linux-gnu/libboost_system.so;optimized;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so.1.71.0;debug;/usr/lib/x86_64-linux-gnu/libboost_filesystem.so;optimized;/usr/lib/x86_64-linux-gnu/libboost_date_time.so.1.71.0;debug;/usr/lib/x86_64-linux-gnu/libboost_date_time.so;optimized;/usr/lib/x86_64-linux-gnu/libboost_iostreams.so.1.71.0;debug;/usr/lib/x86_64-linux-gnu/libboost_iostreams.so;optimized;/usr/lib/x86_64-linux-gnu/libboost_regex.so.1.71.0;debug;/usr/lib/x86_64-linux-gnu/libboost_regex.so;optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so;/usr/lib/libOpenNI.so;/usr/lib/libOpenNI2.so;vtkChartsCore;vtkCommonColor;vtkCommonCore;vtksys;vtkCommonDataModel;vtkCommonMath;vtkCommonMisc;vtkCommonSystem;vtkCommonTransforms;vtkCommonExecutionModel;vtkFiltersGeneral;vtkCommonComputationalGeometry;vtkFiltersCore;vtkInfovisCore;vtkFiltersExtraction;vtkFiltersStatistics;vtkImagingFourier;vtkImagingCore;vtkalglib;vtkRenderingContext2D;vtkRenderingCore;vtkFiltersGeometry;vtkFiltersSources;vtkRenderingFreeType;/usr/lib/x86_64-linux-gnu/libfreetype.so;/usr/lib/x86_64-linux-gnu/libz.so;vtkFiltersModeling;vtkImagingSources;vtkInteractionStyle;vtkInteractionWidgets;vtkFiltersHybrid;vtkImagingColor;vtkImagingGeneral;vtkImagingHybrid;vtkIOImage;vtkDICOMParser;vtkmetaio;/usr/lib/x86_64-linux-gnu/libjpeg.so;/usr/lib/x86_64-linux-gnu/libpng.so;/usr/lib/x86_64-linux-gnu/libtiff.so;vtkRenderingAnnotation;vtkRenderingVolume;vtkIOXML;vtkIOCore;vtkIOXMLParser;/usr/lib/x86_64-linux-gnu/libexpat.so;vtkIOGeometry;vtkIOLegacy;vtkIOPLY;vtkRenderingLOD;vtkViewsContext2D;vtkViewsCore;vtkRenderingContextOpenGL2;vtkRenderingOpenGL2;FLANN::FLANN  
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- livox_laser_simulation: 2 messages, 0 services
+-- +++ processing catkin package: 'realsense_gazebo_plugin'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/realsense_gazebo_plugin)
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found suitable version "1.71.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- +++ processing catkin package: 'soccer_robot'
+-- ==> add_subdirectory(soccer_robot)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/truth_adapter.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/scene_setup.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/leg_odometry.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/visual_localizer.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/pose_ekf.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/ball_kicker.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/referee.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/scripts/record_match.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_robot
+-- +++ processing catkin package: 'soccer_vision'
+-- ==> add_subdirectory(soccer_vision)
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/collect_images.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/annotate.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/prepare_dataset.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/record_video.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/detect_ros.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/collect_reference.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/collect_live_reference.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/scripts/check_dataset.py to /tmp/soccer6-release-check/robocup_soccer/devel/lib/soccer_vision
+-- +++ processing catkin package: 'unitree_legged_msgs'
+-- ==> add_subdirectory(robocup_g1/unitree_ros_to_real/unitree_legged_msgs)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- unitree_legged_msgs: 12 messages, 0 services
+-- +++ processing catkin package: 'unitree_legged_control'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/unitree_legged_control)
+-- +++ processing catkin package: 'g1_12dof_description'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/robots/g1_12dof_description)
+-- +++ processing catkin package: 'unitree_controller'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/unitree_controller)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- +++ processing catkin package: 'unitree_gazebo'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/unitree_gazebo)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- +++ processing catkin package: 'unitree_guide'
+-- ==> add_subdirectory(robocup_g1/unitree_guide)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0")  
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/soccer6-release-check/robocup_soccer/build
+Scanning dependencies of target _livox_laser_simulation_generate_messages_check_deps_CustomMsg
+Scanning dependencies of target geometry_msgs_generate_messages_eus
+Scanning dependencies of target tf_generate_messages_nodejs
+Scanning dependencies of target std_msgs_generate_messages_lisp
+Scanning dependencies of target std_msgs_generate_messages_nodejs
+Scanning dependencies of target _livox_laser_simulation_generate_messages_check_deps_CustomPoint
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target tf_generate_messages_nodejs
+Scanning dependencies of target sensor_msgs_generate_messages_cpp
+Scanning dependencies of target pcl_msgs_generate_messages_cpp
+Scanning dependencies of target std_msgs_generate_messages_py
+Scanning dependencies of target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target pcl_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+Scanning dependencies of target roscpp_generate_messages_cpp
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomPoint
+Scanning dependencies of target sensor_msgs_generate_messages_eus
+Scanning dependencies of target sensor_msgs_generate_messages_lisp
+Scanning dependencies of target geometry_msgs_generate_messages_py
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomMsg
+[  0%] Built target roscpp_generate_messages_cpp
+Scanning dependencies of target roscpp_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_eus
+Scanning dependencies of target tf2_msgs_generate_messages_eus
+Scanning dependencies of target sensor_msgs_generate_messages_py
+Scanning dependencies of target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_eus
+Scanning dependencies of target actionlib_generate_messages_cpp
+Scanning dependencies of target actionlib_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_cpp
+Scanning dependencies of target roscpp_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_py
+Scanning dependencies of target geometry_msgs_generate_messages_lisp
+Scanning dependencies of target tf_generate_messages_cpp
+Scanning dependencies of target roscpp_generate_messages_nodejs
+Scanning dependencies of target std_msgs_generate_messages_cpp
+Scanning dependencies of target tf2_msgs_generate_messages_cpp
+[  0%] Built target tf_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+Scanning dependencies of target rosgraph_msgs_generate_messages_eus
+Scanning dependencies of target tf_generate_messages_eus
+Scanning dependencies of target livox_laser_simulation_generate_messages_nodejs
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+Scanning dependencies of target rosgraph_msgs_generate_messages_lisp
+Scanning dependencies of target actionlib_msgs_generate_messages_eus
+[  0%] Built target tf_generate_messages_eus
+[  1%] Generating Javascript code from livox_laser_simulation/CustomPoint.msg
+Scanning dependencies of target geometry_msgs_generate_messages_nodejs
+Scanning dependencies of target geometry_msgs_generate_messages_cpp
+[  1%] Built target rosgraph_msgs_generate_messages_lisp
+Scanning dependencies of target tf2_msgs_generate_messages_py
+[  1%] Built target actionlib_msgs_generate_messages_eus
+[  1%] Built target geometry_msgs_generate_messages_nodejs
+[  1%] Built target geometry_msgs_generate_messages_cpp
+[  1%] Generating Javascript code from livox_laser_simulation/CustomMsg.msg
+[  1%] Built target tf2_msgs_generate_messages_py
+Scanning dependencies of target actionlib_generate_messages_lisp
+Scanning dependencies of target rosgraph_msgs_generate_messages_py
+Scanning dependencies of target roscpp_generate_messages_lisp
+Scanning dependencies of target tf_generate_messages_lisp
+[  1%] Built target actionlib_generate_messages_lisp
+Scanning dependencies of target livox_laser_simulation_generate_messages_py
+[  1%] Built target tf_generate_messages_lisp
+[  1%] Built target rosgraph_msgs_generate_messages_py
+[  1%] Built target roscpp_generate_messages_lisp
+Scanning dependencies of target actionlib_generate_messages_eus
+[  2%] Generating Python from MSG livox_laser_simulation/CustomPoint
+Scanning dependencies of target rosgraph_msgs_generate_messages_cpp
+Scanning dependencies of target actionlib_msgs_generate_messages_cpp
+Scanning dependencies of target actionlib_generate_messages_py
+[  2%] Built target livox_laser_simulation_generate_messages_nodejs
+[  2%] Built target actionlib_generate_messages_py
+[  2%] Built target actionlib_generate_messages_eus
+[  2%] Built target actionlib_msgs_generate_messages_cpp
+[  2%] Built target rosgraph_msgs_generate_messages_cpp
+[  3%] Generating Python from MSG livox_laser_simulation/CustomMsg
+Scanning dependencies of target actionlib_msgs_generate_messages_nodejs
+Scanning dependencies of target tf_generate_messages_py
+Scanning dependencies of target actionlib_msgs_generate_messages_lisp
+Scanning dependencies of target std_msgs_generate_messages_eus
+[  3%] Built target actionlib_msgs_generate_messages_nodejs
+[  3%] Built target actionlib_msgs_generate_messages_lisp
+[  3%] Built target std_msgs_generate_messages_eus
+[  3%] Built target tf_generate_messages_py
+Scanning dependencies of target tf2_msgs_generate_messages_lisp
+Scanning dependencies of target tf2_msgs_generate_messages_nodejs
+Scanning dependencies of target pcl_msgs_generate_messages_nodejs
+Scanning dependencies of target pcl_msgs_generate_messages_eus
+[  3%] Built target tf2_msgs_generate_messages_nodejs
+[  3%] Built target tf2_msgs_generate_messages_lisp
+[  3%] Built target pcl_msgs_generate_messages_eus
+[  3%] Built target pcl_msgs_generate_messages_nodejs
+Scanning dependencies of target pcl_msgs_generate_messages_py
+Scanning dependencies of target pcl_msgs_generate_messages_lisp
+Scanning dependencies of target actionlib_generate_messages_nodejs
+[  3%] Built target pcl_msgs_generate_messages_py
+[  3%] Built target pcl_msgs_generate_messages_lisp
+[  3%] Built target actionlib_generate_messages_nodejs
+Scanning dependencies of target livox_laser_simulation_generate_messages_eus
+Scanning dependencies of target livox_laser_simulation_generate_messages_cpp
+Scanning dependencies of target gazebo_msgs_generate_messages_lisp
+Scanning dependencies of target gazebo_msgs_generate_messages_cpp
+[  3%] Generating EusLisp code from livox_laser_simulation/CustomPoint.msg
+[  4%] Generating C++ code from livox_laser_simulation/CustomPoint.msg
+[  4%] Built target gazebo_msgs_generate_messages_lisp
+[  4%] Built target gazebo_msgs_generate_messages_cpp
+[  5%] Generating C++ code from livox_laser_simulation/CustomMsg.msg
+Scanning dependencies of target dynamic_reconfigure_generate_messages_nodejs
+[  5%] Built target dynamic_reconfigure_generate_messages_nodejs
+Scanning dependencies of target std_srvs_generate_messages_lisp
+[  6%] Generating EusLisp code from livox_laser_simulation/CustomMsg.msg
+[  6%] Built target std_srvs_generate_messages_lisp
+[  6%] Generating Python msg __init__.py for livox_laser_simulation
+Scanning dependencies of target dynamic_reconfigure_generate_messages_lisp
+[  7%] Generating EusLisp manifest code for livox_laser_simulation
+[  7%] Built target dynamic_reconfigure_generate_messages_lisp
+Scanning dependencies of target std_srvs_generate_messages_py
+[  7%] Built target std_srvs_generate_messages_py
+Scanning dependencies of target dynamic_reconfigure_generate_messages_py
+[  7%] Built target livox_laser_simulation_generate_messages_cpp
+Scanning dependencies of target dynamic_reconfigure_gencfg
+[  7%] Built target dynamic_reconfigure_generate_messages_py
+Scanning dependencies of target dynamic_reconfigure_generate_messages_eus
+Scanning dependencies of target gazebo_ros_gencfg
+[  7%] Built target dynamic_reconfigure_gencfg
+Scanning dependencies of target std_srvs_generate_messages_nodejs
+[  7%] Built target dynamic_reconfigure_generate_messages_eus
+Scanning dependencies of target std_srvs_generate_messages_eus
+[  7%] Built target gazebo_ros_gencfg
+Scanning dependencies of target gazebo_msgs_generate_messages_eus
+[  7%] Built target std_srvs_generate_messages_nodejs
+[  7%] Built target std_srvs_generate_messages_eus
+[  7%] Built target gazebo_msgs_generate_messages_eus
+Scanning dependencies of target trajectory_msgs_generate_messages_eus
+Scanning dependencies of target gazebo_msgs_generate_messages_nodejs
+Scanning dependencies of target trajectory_msgs_generate_messages_cpp
+Scanning dependencies of target trajectory_msgs_generate_messages_nodejs
+[  7%] Built target trajectory_msgs_generate_messages_eus
+[  7%] Built target gazebo_msgs_generate_messages_nodejs
+[  7%] Built target trajectory_msgs_generate_messages_nodejs
+Scanning dependencies of target std_srvs_generate_messages_cpp
+[  7%] Built target trajectory_msgs_generate_messages_cpp
+Scanning dependencies of target trajectory_msgs_generate_messages_py
+[  7%] Built target std_srvs_generate_messages_cpp
+Scanning dependencies of target dynamic_reconfigure_generate_messages_cpp
+Scanning dependencies of target gazebo_msgs_generate_messages_py
+[  7%] Built target trajectory_msgs_generate_messages_py
+Scanning dependencies of target trajectory_msgs_generate_messages_lisp
+[  7%] Built target gazebo_msgs_generate_messages_py
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_MotorCmd
+[  7%] Built target dynamic_reconfigure_generate_messages_cpp
+[  7%] Built target trajectory_msgs_generate_messages_lisp
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_MoveCmd
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_LowState
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_HighState
+[  7%] Built target livox_laser_simulation_generate_messages_py
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_IMU
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_MotorCmd
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_Cartesian
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_HighState
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_MoveCmd
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_LowState
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_BmsCmd
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_HighCmd
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_BmsState
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_IMU
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_MotorState
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_Cartesian
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_BmsCmd
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_HighCmd
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_BmsState
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_LowCmd
+Scanning dependencies of target _unitree_legged_msgs_generate_messages_check_deps_LED
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_MotorState
+Scanning dependencies of target unitree_move_kinetic
+Scanning dependencies of target unitree_external_force
+Scanning dependencies of target controller_manager_msgs_generate_messages_cpp
+[  7%] Building CXX object robocup_g1/unitree_ros/unitree_controller/CMakeFiles/unitree_external_force.dir/src/external_force.cpp.o
+[  7%] Building CXX object robocup_g1/unitree_ros/unitree_controller/CMakeFiles/unitree_move_kinetic.dir/src/move_publisher.cpp.o
+[  7%] Built target controller_manager_msgs_generate_messages_cpp
+Scanning dependencies of target controller_manager_msgs_generate_messages_eus
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_LED
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_LowCmd
+[  7%] Built target controller_manager_msgs_generate_messages_eus
+Scanning dependencies of target controller_manager_msgs_generate_messages_lisp
+Scanning dependencies of target controller_manager_msgs_generate_messages_nodejs
+[  7%] Built target controller_manager_msgs_generate_messages_nodejs
+Scanning dependencies of target controller_manager_msgs_generate_messages_py
+[  7%] Built target controller_manager_msgs_generate_messages_lisp
+[  7%] Built target controller_manager_msgs_generate_messages_py
+Scanning dependencies of target livox_laser_simulation_generate_messages_lisp
+Scanning dependencies of target yaml-cpp
+[  7%] Generating Lisp code from livox_laser_simulation/CustomPoint.msg
+[  8%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/contrib/graphbuilder.cpp.o
+[  8%] Built target livox_laser_simulation_generate_messages_eus
+[  9%] Generating Lisp code from livox_laser_simulation/CustomMsg.msg
+Scanning dependencies of target unitree_legged_msgs_generate_messages_py
+[ 10%] Generating Python from MSG unitree_legged_msgs/MotorCmd
+[ 10%] Built target livox_laser_simulation_generate_messages_lisp
+Scanning dependencies of target unitree_legged_msgs_generate_messages_cpp
+Scanning dependencies of target realsense_gazebo_plugin
+[ 11%] Generating C++ code from unitree_legged_msgs/MotorCmd.msg
+[ 11%] Building CXX object robocup_g1/unitree_ros/realsense_gazebo_plugin/CMakeFiles/realsense_gazebo_plugin.dir/src/RealSensePlugin.cpp.o
+[ 11%] Generating C++ code from unitree_legged_msgs/MotorState.msg
+[ 11%] Generating Python from MSG unitree_legged_msgs/MotorState
+[ 12%] Generating C++ code from unitree_legged_msgs/BmsCmd.msg
+[ 13%] Generating Python from MSG unitree_legged_msgs/BmsCmd
+[ 14%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/contrib/graphbuilderadapter.cpp.o
+[ 15%] Generating C++ code from unitree_legged_msgs/BmsState.msg
+[ 15%] Generating C++ code from unitree_legged_msgs/Cartesian.msg
+[ 16%] Generating Python from MSG unitree_legged_msgs/BmsState
+[ 17%] Generating C++ code from unitree_legged_msgs/IMU.msg
+[ 17%] Generating Python from MSG unitree_legged_msgs/Cartesian
+[ 18%] Generating C++ code from unitree_legged_msgs/LED.msg
+[ 18%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/binary.cpp.o
+[ 18%] Generating C++ code from unitree_legged_msgs/LowCmd.msg
+[ 20%] Generating Python from MSG unitree_legged_msgs/IMU
+[ 21%] Generating C++ code from unitree_legged_msgs/LowState.msg
+[ 22%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/convert.cpp.o
+[ 23%] Generating Python from MSG unitree_legged_msgs/LED
+[ 24%] Generating C++ code from unitree_legged_msgs/HighCmd.msg
+[ 24%] Generating C++ code from unitree_legged_msgs/HighState.msg
+[ 24%] Generating Python from MSG unitree_legged_msgs/LowCmd
+[ 25%] Generating C++ code from unitree_legged_msgs/MoveCmd.msg
+[ 26%] Generating Python from MSG unitree_legged_msgs/LowState
+[ 26%] Built target unitree_legged_msgs_generate_messages_cpp
+Scanning dependencies of target unitree_legged_msgs_generate_messages_eus
+[ 27%] Generating EusLisp code from unitree_legged_msgs/MotorCmd.msg
+[ 28%] Generating Python from MSG unitree_legged_msgs/HighCmd
+[ 28%] Generating EusLisp code from unitree_legged_msgs/MotorState.msg
+[ 29%] Generating EusLisp code from unitree_legged_msgs/BmsCmd.msg
+[ 30%] Generating EusLisp code from unitree_legged_msgs/BmsState.msg
+[ 30%] Generating Python from MSG unitree_legged_msgs/HighState
+[ 31%] Linking CXX executable /tmp/soccer6-release-check/robocup_soccer/devel/lib/unitree_controller/unitree_external_force
+[ 31%] Generating EusLisp code from unitree_legged_msgs/Cartesian.msg
+[ 32%] Linking CXX executable /tmp/soccer6-release-check/robocup_soccer/devel/lib/unitree_controller/unitree_move_kinetic
+[ 33%] Generating EusLisp code from unitree_legged_msgs/IMU.msg
+[ 34%] Generating Python from MSG unitree_legged_msgs/MoveCmd
+[ 34%] Built target unitree_external_force
+Scanning dependencies of target unitree_legged_msgs_generate_messages_lisp
+[ 35%] Generating EusLisp code from unitree_legged_msgs/LED.msg
+[ 36%] Generating Lisp code from unitree_legged_msgs/MotorCmd.msg
+[ 36%] Built target unitree_move_kinetic
+[ 37%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/depthguard.cpp.o
+Scanning dependencies of target unitree_legged_msgs_generate_messages_nodejs
+[ 38%] Generating Javascript code from unitree_legged_msgs/MotorCmd.msg
+[ 38%] Generating Lisp code from unitree_legged_msgs/MotorState.msg
+[ 38%] Generating EusLisp code from unitree_legged_msgs/LowCmd.msg
+[ 38%] Generating Javascript code from unitree_legged_msgs/MotorState.msg
+[ 40%] Generating Python msg __init__.py for unitree_legged_msgs
+[ 41%] Generating Lisp code from unitree_legged_msgs/BmsCmd.msg
+[ 42%] Generating Javascript code from unitree_legged_msgs/BmsCmd.msg
+[ 43%] Generating EusLisp code from unitree_legged_msgs/LowState.msg
+[ 44%] Generating Lisp code from unitree_legged_msgs/BmsState.msg
+[ 45%] Generating Javascript code from unitree_legged_msgs/BmsState.msg
+[ 45%] Generating Lisp code from unitree_legged_msgs/Cartesian.msg
+[ 46%] Generating EusLisp code from unitree_legged_msgs/HighCmd.msg
+[ 46%] Built target unitree_legged_msgs_generate_messages_py
+Scanning dependencies of target unitree_legged_msgs_gencpp
+[ 46%] Generating Javascript code from unitree_legged_msgs/Cartesian.msg
+[ 46%] Built target unitree_legged_msgs_gencpp
+[ 47%] Generating Lisp code from unitree_legged_msgs/IMU.msg
+[ 48%] Generating Lisp code from unitree_legged_msgs/LED.msg
+[ 49%] Generating Javascript code from unitree_legged_msgs/IMU.msg
+[ 49%] Generating EusLisp code from unitree_legged_msgs/HighState.msg
+[ 49%] Generating Lisp code from unitree_legged_msgs/LowCmd.msg
+[ 49%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/directives.cpp.o
+[ 50%] Generating Lisp code from unitree_legged_msgs/LowState.msg
+[ 51%] Generating Javascript code from unitree_legged_msgs/LED.msg
+[ 51%] Generating Javascript code from unitree_legged_msgs/LowCmd.msg
+[ 52%] Generating Lisp code from unitree_legged_msgs/HighCmd.msg
+[ 53%] Generating EusLisp code from unitree_legged_msgs/MoveCmd.msg
+[ 53%] Generating Lisp code from unitree_legged_msgs/HighState.msg
+[ 54%] Generating Javascript code from unitree_legged_msgs/LowState.msg
+[ 55%] Generating EusLisp manifest code for unitree_legged_msgs
+[ 56%] Generating Lisp code from unitree_legged_msgs/MoveCmd.msg
+[ 57%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emit.cpp.o
+[ 58%] Generating Javascript code from unitree_legged_msgs/HighCmd.msg
+[ 58%] Built target unitree_legged_msgs_generate_messages_lisp
+[ 58%] Generating Javascript code from unitree_legged_msgs/HighState.msg
+[ 60%] Generating Javascript code from unitree_legged_msgs/MoveCmd.msg
+Scanning dependencies of target livox_laser_simulation_generate_messages
+[ 60%] Built target livox_laser_simulation_generate_messages
+[ 60%] Built target unitree_legged_msgs_generate_messages_nodejs
+Scanning dependencies of target unitree_legged_control
+[ 61%] Building CXX object robocup_g1/unitree_ros/realsense_gazebo_plugin/CMakeFiles/realsense_gazebo_plugin.dir/src/gazebo_ros_realsense.cpp.o
+[ 62%] Building CXX object robocup_g1/unitree_ros/unitree_legged_control/CMakeFiles/unitree_legged_control.dir/src/joint_controller.cpp.o
+Scanning dependencies of target livox_laser_simulation
+[ 63%] Building CXX object robocup_g1/unitree_ros/livox_laser_simulation/CMakeFiles/livox_laser_simulation.dir/src/livox_points_plugin.cpp.o
+[ 63%] Built target unitree_legged_msgs_generate_messages_eus
+[ 64%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitfromevents.cpp.o
+[ 64%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitter.cpp.o
+[ 65%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitterstate.cpp.o
+[ 66%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitterutils.cpp.o
+Scanning dependencies of target unitree_controller
+[ 67%] Building CXX object robocup_g1/unitree_ros/unitree_controller/CMakeFiles/unitree_controller.dir/src/body.cpp.o
+[ 67%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/exceptions.cpp.o
+[ 68%] Linking CXX shared library /tmp/soccer6-release-check/robocup_soccer/devel/lib/libunitree_controller.so
+[ 68%] Built target unitree_controller
+[ 69%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/exp.cpp.o
+Scanning dependencies of target unitreeDrawForcePlugin
+[ 69%] Building CXX object robocup_g1/unitree_ros/unitree_gazebo/CMakeFiles/unitreeDrawForcePlugin.dir/plugin/draw_force_plugin.cc.o
+[ 70%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/fptostring.cpp.o
+[ 70%] Building CXX object robocup_g1/unitree_ros/unitree_legged_control/CMakeFiles/unitree_legged_control.dir/src/unitree_joint_control_tool.cpp.o
+[ 70%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/memory.cpp.o
+[ 71%] Linking CXX shared library /tmp/soccer6-release-check/robocup_soccer/devel/lib/libunitree_legged_control.so
+[ 71%] Built target unitree_legged_control
+Scanning dependencies of target unitreeFootContactPlugin
+[ 72%] Building CXX object robocup_g1/unitree_ros/unitree_gazebo/CMakeFiles/unitreeFootContactPlugin.dir/plugin/foot_contact_plugin.cc.o
+[ 73%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/node.cpp.o
+[ 74%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/node_data.cpp.o
+[ 74%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/nodebuilder.cpp.o
+[ 75%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/nodeevents.cpp.o
+[ 76%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/null.cpp.o
+[ 76%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/ostream_wrapper.cpp.o
+[ 77%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/parse.cpp.o
+In file included from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:23:
+/tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:25:11: warning: ‘using uint8_t = uint8_t’ is deprecated: use std::uint8_t instead of pcl::uint8_t [-Wdeprecated-declarations]
+   25 |   uint8_t tag;        /**< Livox point tag   */
+      |           ^~~
+In file included from /usr/include/pcl-1.10/pcl/PCLPointField.h:10,
+                 from /usr/include/pcl-1.10/pcl/conversions.h:46,
+                 from /opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:6:
+/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9: note: declared here
+   92 |   using uint8_t [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         ^~~~~~~
+In file included from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:23:
+/tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:26:11: warning: ‘using uint8_t = uint8_t’ is deprecated: use std::uint8_t instead of pcl::uint8_t [-Wdeprecated-declarations]
+   26 |   uint8_t line;       /**< Laser line id     */
+      |           ^~~~
+In file included from /usr/include/pcl-1.10/pcl/PCLPointField.h:10,
+                 from /usr/include/pcl-1.10/pcl/conversions.h:46,
+                 from /opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:6:
+/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9: note: declared here
+   92 |   using uint8_t [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         ^~~~~~~
+In file included from /usr/include/boost/preprocessor/tuple/elem.hpp:23,
+                 from /usr/include/boost/preprocessor/arithmetic/add.hpp:21,
+                 from /usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66,
+                 from /usr/include/boost/mpl/aux_/na_spec.hpp:28,
+                 from /usr/include/boost/mpl/next_prior.hpp:18,
+                 from /usr/include/boost/mpl/next.hpp:17,
+                 from /usr/include/boost/mpl/list/aux_/push_front.hpp:18,
+                 from /usr/include/boost/mpl/list/list0.hpp:19,
+                 from /usr/include/boost/mpl/list/list10.hpp:18,
+                 from /usr/include/boost/mpl/list/list20.hpp:18,
+                 from /usr/include/boost/mpl/list.hpp:36,
+                 from /usr/include/boost/math/policies/policy.hpp:9,
+                 from /usr/include/boost/math/policies/error_handling.hpp:21,
+                 from /usr/include/boost/math/special_functions/round.hpp:14,
+                 from /opt/ros/noetic/include/ros/time.h:58,
+                 from /opt/ros/noetic/include/ros/serialization.h:34,
+                 from /tmp/soccer6-release-check/robocup_soccer/devel/include/livox_laser_simulation/CustomMsg.h:14,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/include/livox_laser_simulation/livox_points_plugin.h:7,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:5:
+/tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:39:37: warning: ‘using uint8_t = uint8_t’ is deprecated: use std::uint8_t instead of pcl::uint8_t [-Wdeprecated-declarations]
+   39 |                                    (uint8_t, tag, tag)
+      |                                     ^~~~~~~
+In file included from /usr/include/pcl-1.10/pcl/PCLPointField.h:10,
+                 from /usr/include/pcl-1.10/pcl/conversions.h:46,
+                 from /opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:6:
+/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9: note: declared here
+   92 |   using uint8_t [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         ^~~~~~~
+In file included from /usr/include/boost/preprocessor/tuple/elem.hpp:23,
+                 from /usr/include/boost/preprocessor/arithmetic/add.hpp:21,
+                 from /usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66,
+                 from /usr/include/boost/mpl/aux_/na_spec.hpp:28,
+                 from /usr/include/boost/mpl/next_prior.hpp:18,
+                 from /usr/include/boost/mpl/next.hpp:17,
+                 from /usr/include/boost/mpl/list/aux_/push_front.hpp:18,
+                 from /usr/include/boost/mpl/list/list0.hpp:19,
+                 from /usr/include/boost/mpl/list/list10.hpp:18,
+                 from /usr/include/boost/mpl/list/list20.hpp:18,
+                 from /usr/include/boost/mpl/list.hpp:36,
+                 from /usr/include/boost/math/policies/policy.hpp:9,
+                 from /usr/include/boost/math/policies/error_handling.hpp:21,
+                 from /usr/include/boost/math/special_functions/round.hpp:14,
+                 from /opt/ros/noetic/include/ros/time.h:58,
+                 from /opt/ros/noetic/include/ros/serialization.h:34,
+                 from /tmp/soccer6-release-check/robocup_soccer/devel/include/livox_laser_simulation/CustomMsg.h:14,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/include/livox_laser_simulation/livox_points_plugin.h:7,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:5:
+/tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/include/livox_laser_simulation/livox_point_xyzrtl.h:40:37: warning: ‘using uint8_t = uint8_t’ is deprecated: use std::uint8_t instead of pcl::uint8_t [-Wdeprecated-declarations]
+   40 |                                    (uint8_t, line, line)
+      |                                     ^~~~~~~
+In file included from /usr/include/pcl-1.10/pcl/PCLPointField.h:10,
+                 from /usr/include/pcl-1.10/pcl/conversions.h:46,
+                 from /opt/ros/noetic/include/pcl_conversions/pcl_conversions.h:44,
+                 from /tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/livox_points_plugin.cpp:6:
+/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9: note: declared here
+   92 |   using uint8_t [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;
+      |         ^~~~~~~
+[ 78%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/parser.cpp.o
+[ 78%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/regex_yaml.cpp.o
+[ 80%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scanner.cpp.o
+[ 81%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scanscalar.cpp.o
+[ 81%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scantag.cpp.o
+[ 82%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scantoken.cpp.o
+[ 83%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/simplekey.cpp.o
+[ 83%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/singledocparser.cpp.o
+[ 84%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/stream.cpp.o
+[ 85%] Building CXX object robocup_g1/unitree_guide/thirdParty/yaml-cpp/CMakeFiles/yaml-cpp.dir/src/tag.cpp.o
+[ 86%] Building CXX object robocup_g1/unitree_ros/livox_laser_simulation/CMakeFiles/livox_laser_simulation.dir/src/livox_ode_multiray_shape.cpp.o
+[ 87%] Linking CXX shared library /tmp/soccer6-release-check/robocup_soccer/devel/lib/libyaml-cpp.so
+[ 87%] Built target yaml-cpp
+Scanning dependencies of target unitree_legged_msgs_generate_messages
+[ 87%] Built target unitree_legged_msgs_generate_messages
+Scanning dependencies of target unitree_servo
+[ 88%] Building CXX object robocup_g1/unitree_ros/unitree_controller/CMakeFiles/unitree_servo.dir/src/servo.cpp.o
+[ 88%] Linking CXX shared library /tmp/soccer6-release-check/robocup_soccer/devel/lib/libunitreeFootContactPlugin.so
+Scanning dependencies of target pose_publisher
+[ 89%] Building CXX object robocup_g1/unitree_ros/unitree_controller/CMakeFiles/pose_publisher.dir/src/pose_publisher.cpp.o
+[ 90%] Linking CXX shared library /tmp/soccer6-release-check/robocup_soccer/devel/lib/librealsense_gazebo_plugin.so
+[ 90%] Built target unitreeFootContactPlugin
+Scanning dependencies of target junior_ctrl
+[ 91%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/main.cpp.o
+[ 91%] Built target realsense_gazebo_plugin
+[ 91%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/FSM/FSM.cpp.o
+[ 92%] Linking CXX shared library /tmp/soccer6-release-check/robocup_soccer/devel/lib/libunitreeDrawForcePlugin.so
+[ 92%] Built target unitreeDrawForcePlugin
+[ 93%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/FSM/FSMState.cpp.o
+[ 93%] Linking CXX executable /tmp/soccer6-release-check/robocup_soccer/devel/lib/unitree_controller/unitree_servo
+[ 93%] Built target unitree_servo
+[ 94%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/FSM/State_FixedStand.cpp.o
+[ 95%] Linking CXX executable /tmp/soccer6-release-check/robocup_soccer/devel/lib/unitree_controller/pose_publisher
+[ 95%] Built target pose_publisher
+[ 95%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/FSM/State_Passive.cpp.o
+[ 96%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/FSM/State_locomotion.cpp.o
+[ 97%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/control/ControlFrame.cpp.o
+[ 97%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/interface/IOROS.cpp.o
+[ 98%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/interface/IOSDK.cpp.o
+[100%] Building CXX object robocup_g1/unitree_guide/CMakeFiles/junior_ctrl.dir/src/interface/KeyBoard.cpp.o
+[100%] Linking CXX shared library /tmp/soccer6-release-check/robocup_soccer/devel/lib/liblivox_laser_simulation.so
+[100%] Built target livox_laser_simulation
+[100%] Linking CXX executable /tmp/soccer6-release-check/robocup_soccer/devel/lib/unitree_guide/junior_ctrl
+[100%] Built target junior_ctrl
+Base path: /tmp/soccer6-release-check/robocup_soccer
+Source space: /tmp/soccer6-release-check/robocup_soccer/src
+Build space: /tmp/soccer6-release-check/robocup_soccer/build
+Devel space: /tmp/soccer6-release-check/robocup_soccer/devel
+Install space: /tmp/soccer6-release-check/robocup_soccer/install
+####
+#### Running command: "cmake /tmp/soccer6-release-check/robocup_soccer/src -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_BUILD_TYPE=Release -DCATKIN_DEVEL_PREFIX=/tmp/soccer6-release-check/robocup_soccer/devel -DCMAKE_INSTALL_PREFIX=/tmp/soccer6-release-check/robocup_soccer/install -G Unix Makefiles" in "/tmp/soccer6-release-check/robocup_soccer/build"
+####
+####
+#### Running command: "make -j6" in "/tmp/soccer6-release-check/robocup_soccer/build"
+####
+/tmp/soccer6-release-check/robocup_soccer/src/soccer_robot
+/tmp/soccer6-release-check/robocup_soccer/src/soccer_training
+xacro: in-order processing became default in ROS Melodic. You can drop the option.
+/tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_guide/launch/gazebo.launch
+/tmp/soccer6-release-check/robocup_soccer/src/robocup_g1/unitree_ros/unitree_controller/launch/set_ctrl.launch
+/opt/ros/noetic/share/gazebo_ros/launch/empty_world.launch
+/tmp/soccer6-release-check/robocup_soccer/src/soccer_robot/launch/simulation.launch
+/soccer_ball_kicker/approach_speed: 0.27
+/soccer_ball_kicker/foot_offset: 0.1
+/soccer_ball_kicker/kick_duration: 1.35
+/soccer_ball_kicker/kick_speed: 0.65
+/soccer_ball_kicker/maximum_attempts: 3
+/soccer_ball_kicker/mission_timeout: 150.0
+/soccer_ball_kicker/mode: vision
+/soccer_ball_kicker/pose_topic: /soccer/vision/odom
+/soccer_ball_kicker/stand_off: 0.46
+/soccer_ball_kicker/target_goal_x: 4.5
+/soccer_ball_kicker/target_goal_y: 0.0
+/soccer_yolo11/confidence: 0.35
+/soccer_yolo11/device: auto
+/soccer_yolo11/weights: /tmp/soccer6-release-check/robocup_soccer/src/soccer_vision/../../training/weights/reference_best.pt
+

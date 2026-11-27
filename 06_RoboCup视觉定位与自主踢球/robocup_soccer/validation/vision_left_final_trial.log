@@ -1,0 +1,20 @@
+STATE {'state': 'IDLE', 'active': False, 'mode': 'vision', 'attempts': 0, 'foot_contact': False}
+STATE {'state': 'APPROACH', 'active': True, 'mode': 'vision', 'attempts': 0, 'foot_contact': False, 'ball_body': [2.442652972884823, 0.04211580556397422], 'position_error': [2.0928169373959244, 0.3570995325617512], 'heading_error': -0.5189617301152005, 'detour': False}
+POSITION [1.241, [-2.7998899408917035, -0.6933342312666814, 0.4027349817719588], [-0.6, 0.4, 0.1099999999915634], 0.7503710133036887, 0.0]
+POSITION [4.222, [-2.248936766291687, -0.3669514401810231, -0.24202707610090013], [-0.6, 0.4, 0.1099999999915634], 0.7560542027620054, 0.0]
+POSITION [7.207, [-1.3857685299720823, -0.12645642410174177, -0.14019700697963708], [-0.6, 0.4, 0.1099999999915634], 0.7530638482966505, 0.0]
+POSITION [10.198, [-1.0720911967571651, 0.24546692917943136, -0.07881456687399829], [-0.6, 0.4, 0.1099999999915634], 0.7576037247222033, 0.0]
+STATE {'state': 'ALIGN', 'active': True, 'mode': 'vision', 'attempts': 0, 'foot_contact': False, 'ball_body': [0.49469078859099624, -0.07954743275346694], 'position_error': [0.033796750660965345, 0.016247586952941387], 'heading_error': 0.009132323363987824, 'detour': False}
+STATE {'state': 'APPROACH', 'active': True, 'mode': 'vision', 'attempts': 0, 'foot_contact': False, 'ball_body': [0.5058849854663239, -0.08982959041211082], 'position_error': [0.045613946129007515, 0.008915385902366037], 'heading_error': 0.002727507123088141, 'detour': False}
+POSITION [13.189, [-1.0691640506223823, 0.6932697328980252, -0.0738250777943866], [-0.6, 0.4, 0.1099999999915634], 0.7515163760507216, 0.0]
+STATE {'state': 'ALIGN', 'active': True, 'mode': 'vision', 'attempts': 0, 'foot_contact': False, 'ball_body': [0.44849457834447626, -0.1128465442569719], 'position_error': [-0.010538207147260595, -0.008496643233074341], 'heading_error': -0.009466187953462005, 'detour': False}
+STATE {'state': 'KICK', 'active': True, 'mode': 'vision', 'attempts': 1, 'foot_contact': False, 'ball_body': [0.4515756256535553, -0.12277751126544352], 'position_error': [-0.007226327707787543, -0.017417330970341857], 'heading_error': -0.011667627538225742, 'detour': False}
+POSITION [16.182, [-1.0445511444047715, 0.5564872773838216, -0.06798325658309869], [-0.6, 0.4, 0.1099999999915634], 0.7550349177870377, 0.0]
+EVENT {'type': 'FOOT_CONTACT', 'stamp': 17.196, 'collisions': 'soccer_ball::ball::collision g1_12dof_gazebo::right_ankle_roll_link::right_ankle_roll_link_fixed_joint_lump__soccer_toe_collision_collision_4', 'force': [291.792567442546, -45.88903219213974, 28.94537306795499], 'positions': [[-0.7043923865338788, 0.4141663338954632, 0.07861536816931586]], 'normals': [[0.9496713638148392, -0.1288730153361791, 0.2855101516027481]]}
+STATE {'state': 'VERIFY', 'active': True, 'mode': 'vision', 'attempts': 1, 'foot_contact': True}
+EVENT {'type': 'FOOT_CONTACT', 'stamp': 17.911, 'collisions': 'soccer_ball::ball::collision g1_12dof_gazebo::right_ankle_roll_link::right_ankle_roll_link_fixed_joint_lump__soccer_toe_collision_collision_4', 'force': [-255.26565346034556, -17.415822355296022, 127.33796216821989], 'positions': [[-0.36586862066659076, 0.39273435483109476, 0.0855414700172275]], 'normals': [[0.9068500911785029, -0.3573254593826075, 0.22347578885988836]]}
+POSITION [19.181, [-0.19916701644342996, 0.5644794595618444, -0.17130290236354884], [0.8811768387400655, 0.09686038822877459, 0.1099999999915634], 0.7515746522868486, 0.9115529027871566]
+POSITION [22.166, [-0.23582603101011473, 0.6644187540889047, -0.4528094606984311], [3.5357802975715775, -0.500502235325285, 0.1099999999915634], 0.7532880110124505, 0.9115529027871566]
+EVENT {'type': 'GOAL', 'stamp': 23.384, 'crossing': [4.61, -0.7422327648252665, 0.1099999999915634], 'velocity': [0.889314391568455, -0.20012148192765347, 8.436464214722772e-11], 'foot_contacts': 2, 'elapsed': 22.343}
+STATE {'state': 'GOAL', 'active': False, 'mode': 'vision', 'attempts': 1, 'foot_contact': True}
+FINAL {'state': 'GOAL', 'active': False, 'mode': 'vision', 'attempts': 1, 'foot_contact': True} contacts 2

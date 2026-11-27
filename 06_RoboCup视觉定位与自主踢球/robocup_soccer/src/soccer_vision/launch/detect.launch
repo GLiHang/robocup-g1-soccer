@@ -1,0 +1,16 @@
+<launch>
+  <arg name="weights" default="$(find soccer_vision)/../../training/weights/reference_best.pt"/>
+  <arg name="device" default="auto"/>
+  <arg name="view" default="true"/>
+  <node pkg="soccer_vision" type="detect_ros.py" name="soccer_yolo11" output="screen" required="true">
+    <param name="weights" value="$(arg weights)"/>
+    <param name="device" value="$(arg device)"/>
+    <param name="confidence" value="0.35"/>
+  </node>
+  <node if="$(arg view)" pkg="image_view" type="image_view" name="horizontal_detections">
+    <remap from="image" to="/soccer_vision/horizontal/annotated"/>
+  </node>
+  <node if="$(arg view)" pkg="image_view" type="image_view" name="normal_detections">
+    <remap from="image" to="/soccer_vision/normal/annotated"/>
+  </node>
+</launch>

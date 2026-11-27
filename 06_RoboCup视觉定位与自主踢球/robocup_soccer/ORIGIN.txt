@@ -1,0 +1,6 @@
+基础工作空间：同目录已有 robocup_yolo11.zip
+SHA256: 53971d2a8c155c91765f946b492ca9c620e60d6a20cb80f0d4cb6410b5e0ebbe
+新增 soccer_robot：RGB-D 地标定位、足端里程计、EKF、球后站位与真实碰撞触球、裁判和录像。
+沿用 G1 模型与步态策略；修改脚掌碰撞体、足球接触传感器、俯视相机和速度指令超时停车。
+训练代码使用 Ultralytics 8.3.220，许可证见 licenses/Ultralytics-AGPL-3.0.txt。
+原机器人模型、第三方库和策略保留各自版权；新增代码许可仅适用于 src/soccer_robot，见该目录 LICENSE。

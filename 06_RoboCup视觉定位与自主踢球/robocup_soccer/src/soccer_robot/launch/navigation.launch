@@ -1,0 +1,21 @@
+<launch>
+  <arg name="mode" default="truth"/>
+  <arg name="use_ekf" default="true"/>
+  <arg name="view" default="true"/>
+  <arg name="weights" default="$(find soccer_vision)/../../training/weights/reference_best.pt"/>
+  <node pkg="soccer_robot" type="referee.py" name="soccer_referee" output="screen"/>
+  <node pkg="soccer_robot" type="leg_odometry.py" name="soccer_leg_odometry" output="screen"/>
+  <node if="$(eval arg('mode') == 'truth')" pkg="soccer_robot" type="truth_adapter.py" name="soccer_truth_adapter" output="screen"/>
+  <group if="$(eval arg('mode') != 'truth')">
+    <include file="$(find soccer_vision)/launch/detect.launch">
+      <arg name="weights" value="$(arg weights)"/><arg name="view" value="$(arg view)"/>
+    </include>
+    <node pkg="soccer_robot" type="visual_localizer.py" name="soccer_visual_localizer" output="screen"/>
+    <node if="$(arg use_ekf)" pkg="soccer_robot" type="pose_ekf.py" name="soccer_pose_ekf" output="screen"/>
+  </group>
+  <node pkg="soccer_robot" type="ball_kicker.py" name="soccer_ball_kicker" output="screen">
+    <rosparam command="load" file="$(find soccer_robot)/config/control.yaml"/>
+    <param name="mode" value="$(arg mode)"/>
+    <param name="pose_topic" value="$(eval '/soccer/ekf/odom' if arg('use_ekf') else '/soccer/vision/odom')"/>
+  </node>
+</launch>

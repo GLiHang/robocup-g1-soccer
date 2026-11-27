@@ -1,0 +1,16 @@
+STATE {'state': 'IDLE', 'active': False, 'mode': 'relative', 'attempts': 0, 'foot_contact': False}
+STATE {'state': 'APPROACH', 'active': True, 'mode': 'relative', 'attempts': 0, 'foot_contact': False, 'ball_body': [1.9807208152156184, 0.41835001815350187], 'position_error': [1.5171331829570636, 0.5001210840442376], 'heading_error': 0.03946905952750754, 'detour': False}
+POSITION [1.248, [-2.522551516617759, -0.08678078746512742, -0.1000618840186068], [-0.5, 0.2, 0.1099999999915634], 0.7500483851205052, 0.0]
+POSITION [4.237, [-1.8272269159927754, 0.2680937499858882, -0.09937476043772987], [-0.5, 0.2, 0.1099999999915634], 0.7569357797905192, 0.0]
+POSITION [7.221, [-0.9662825657076971, 0.37749738305083513, -0.02786334320484641], [-0.5, 0.2, 0.1099999999915634], 0.7513568964947757, 0.0]
+POSITION [10.207, [-0.9279148770201121, 0.2965201278666158, -0.05093172769990324], [-0.5, 0.2, 0.1099999999915634], 0.7570135070280692, 0.0]
+STATE {'state': 'ALIGN', 'active': True, 'mode': 'relative', 'attempts': 0, 'foot_contact': False, 'ball_body': [0.42442925232174755, -0.07453156578598126], 'position_error': [-0.03675329890588546, 0.019864697080573812], 'heading_error': 0.01216624870895833, 'detour': False}
+STATE {'state': 'KICK', 'active': True, 'mode': 'relative', 'attempts': 1, 'foot_contact': False, 'ball_body': [0.45096420073706994, -0.10537586525974837], 'position_error': [-0.010106730626671452, -0.01043590396118832], 'heading_error': 0.010987183778804635, 'detour': False}
+STATE {'state': 'VERIFY', 'active': True, 'mode': 'relative', 'attempts': 1, 'foot_contact': False}
+EVENT {'type': 'FOOT_CONTACT', 'stamp': 12.161, 'collisions': 'soccer_ball::ball::collision g1_12dof_gazebo::right_ankle_roll_link::right_ankle_roll_link_fixed_joint_lump__soccer_toe_collision_collision_4', 'force': [401.61383105875717, 9.272667040422103, 96.3534087343308], 'positions': [[-0.6027472371022572, 0.21014051439514264, 0.07519139920797456]], 'normals': [[0.9430137441575257, -0.09306960184174798, 0.3194732031689403]]}
+EVENT {'type': 'FOOT_CONTACT', 'stamp': 12.339, 'collisions': 'soccer_ball::ball::collision g1_12dof_gazebo::right_ankle_roll_link::right_ankle_roll_link_fixed_joint_lump__soccer_toe_collision_collision_4', 'force': [11.203649109797448, 0.48326835607129015, 4.289215135375099], 'positions': [[-0.4192744178327398, 0.20566916767517113, 0.08153673932370219]], 'normals': [[0.9450105689433557, -0.19996851209475167, 0.25878102472160947]]}
+POSITION [13.209, [-0.2197932131903497, 0.35187302742370763, -0.08380768520877636], [0.8506850931671377, 0.02046790762023226, 0.1099999999915634], 0.7493207240428015, 1.2970147671710501]
+EVENT {'type': 'GOAL', 'stamp': 16.139, 'crossing': [4.61, -0.5046963418761178, 0.1099999999915634], 'velocity': [1.2845412918406107, -0.17944630343428106, 8.436464214722772e-11], 'foot_contacts': 2, 'elapsed': 15.091}
+STATE {'state': 'GOAL', 'active': False, 'mode': 'relative', 'attempts': 1, 'foot_contact': True}
+POSITION [16.195, [-0.1793182250500455, 0.4749649963410809, -0.34681922969147383], [4.68632539060342, -0.5153587544345588, 0.1099999999915634], 0.75642029012039, 1.2970147671710501]
+FINAL {'state': 'GOAL', 'active': False, 'mode': 'relative', 'attempts': 1, 'foot_contact': True} contacts 2

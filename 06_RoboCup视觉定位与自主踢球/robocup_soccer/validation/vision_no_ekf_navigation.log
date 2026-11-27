@@ -1,0 +1,54 @@
+[INFO] [1792551819.714155, 18.648000]: 进球：{'type': 'GOAL', 'stamp': 18.648, 'crossing': [4.61, -0.053604453470988425, 0.1099999999915634], 'velocity': [1.2518826912860042, -0.062197082670897616, 8.436464214722772e-11], 'foot_contacts': 2, 'elapsed': 15.407}
+... logging to /home/cloud/.ros/log/f008e81c-ccfb-11f1-802c-7f1f8b1f3704/roslaunch-cloud-JIAOLONG-Series-70519.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/cloud/robot/6/robocup_soccer/src/soccer_robot/launch/navigation.launch
+[1mstarted roslaunch server http://cloud-JIAOLONG-Series:35035/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /soccer_ball_kicker/approach_speed: 0.27
+ * /soccer_ball_kicker/foot_offset: 0.1
+ * /soccer_ball_kicker/kick_duration: 1.35
+ * /soccer_ball_kicker/kick_speed: 0.65
+ * /soccer_ball_kicker/maximum_attempts: 3
+ * /soccer_ball_kicker/mission_timeout: 150.0
+ * /soccer_ball_kicker/mode: vision
+ * /soccer_ball_kicker/pose_topic: /soccer/vision/odom
+ * /soccer_ball_kicker/robot_height: 0.75
+ * /soccer_ball_kicker/sensor_timeout: 0.65
+ * /soccer_ball_kicker/stand_off: 0.46
+ * /soccer_ball_kicker/target_goal_x: 4.5
+ * /soccer_ball_kicker/target_goal_y: 0.0
+ * /soccer_yolo11/confidence: 0.35
+ * /soccer_yolo11/device: auto
+ * /soccer_yolo11/weights: /home/cloud/robot...
+
+NODES
+  /
+    soccer_ball_kicker (soccer_robot/ball_kicker.py)
+    soccer_leg_odometry (soccer_robot/leg_odometry.py)
+    soccer_referee (soccer_robot/referee.py)
+    soccer_visual_localizer (soccer_robot/visual_localizer.py)
+    soccer_yolo11 (soccer_vision/detect_ros.py)
+
+[1mROS_MASTER_URI=http://localhost:11481[0m
+]2;/home/cloud/robot/6/robocup_soccer/src/soccer_robot/launch/navigation.launch http://localhost:11481
+[1mprocess[soccer_referee-1]: started with pid [70534][0m
+[1mprocess[soccer_leg_odometry-2]: started with pid [70535][0m
+[1mprocess[soccer_yolo11-3]: started with pid [70536][0m
+[1mprocess[soccer_visual_localizer-4]: started with pid [70537][0m
+[1mprocess[soccer_ball_kicker-5]: started with pid [70538][0m
+[soccer_ball_kicker-5] killing on exit
+[soccer_visual_localizer-4] killing on exit
+[soccer_yolo11-3] killing on exit
+[soccer_leg_odometry-2] killing on exit
+[soccer_referee-1] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

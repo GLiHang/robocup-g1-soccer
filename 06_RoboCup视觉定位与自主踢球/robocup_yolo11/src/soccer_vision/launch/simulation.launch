@@ -1,0 +1,15 @@
+<launch>
+  <arg name="gui" default="true"/>
+  <arg name="dataset_mode" default="false"/>
+  <include file="$(find unitree_guide)/launch/gazebo.launch">
+    <arg name="world" value="$(find soccer_vision)/worlds/soccer.world"/>
+    <arg name="extra_model_path" value="$(find soccer_vision)/models"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="user_debug" value="$(arg dataset_mode)"/>
+    <arg name="enable_cameras" value="true"/>
+    <arg name="lidar_downsample" value="8"/>
+    <arg name="spawn_z" value="$(eval 0.26 if arg('dataset_mode') else 0.76)"/>
+    <arg name="unpause" value="false"/>
+    <arg name="initial_joints" value="-J left_hip_pitch_joint -0.3 -J left_knee_joint 0.6 -J left_ankle_pitch_joint -0.3 -J right_hip_pitch_joint -0.3 -J right_knee_joint 0.6 -J right_ankle_pitch_joint -0.3"/>
+  </include>
+</launch>

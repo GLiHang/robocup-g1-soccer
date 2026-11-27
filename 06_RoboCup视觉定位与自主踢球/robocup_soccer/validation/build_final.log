@@ -1,0 +1,534 @@
+-- Using CATKIN_DEVEL_PREFIX: /home/cloud/robot/6/robocup_soccer/devel
+-- Using CMAKE_PREFIX_PATH: /home/cloud/robot/6/robocup_soccer/devel;/opt/ros/noetic
+-- This workspace overlays: /home/cloud/robot/6/robocup_soccer/devel;/opt/ros/noetic
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using Debian Python package layout
+-- Using empy: /usr/lib/python3/dist-packages/em.py
+-- Using CATKIN_ENABLE_TESTING: ON
+-- Call enable_testing()
+-- Using CATKIN_TEST_RESULTS_DIR: /home/cloud/robot/6/robocup_soccer/build/test_results
+-- Forcing gtest/gmock from source, though one was otherwise available.
+-- Found gtest sources under '/usr/src/googletest': gtests will be built
+-- Found gmock sources under '/usr/src/googletest': gmock will be built
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Using Python nosetests: /usr/bin/nosetests3
+-- catkin 0.8.12
+-- BUILD_SHARED_LIBS is on
+-- BUILD_SHARED_LIBS is on
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- ~~  traversing 12 packages in topological order:
+-- ~~  - realsense2_description
+-- ~~  - soccer_training
+-- ~~  - livox_laser_simulation
+-- ~~  - realsense_gazebo_plugin
+-- ~~  - soccer_robot
+-- ~~  - soccer_vision
+-- ~~  - unitree_legged_msgs
+-- ~~  - unitree_legged_control
+-- ~~  - g1_12dof_description
+-- ~~  - unitree_controller
+-- ~~  - unitree_gazebo
+-- ~~  - unitree_guide
+-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-- +++ processing catkin package: 'realsense2_description'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/realsense2_description)
+-- +++ processing catkin package: 'soccer_training'
+-- ==> add_subdirectory(soccer_training)
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_training/scripts/train.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_training/scripts/validate.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_training/scripts/predict.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_training/scripts/export.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_training
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_training/scripts/setup_environment.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_training
+-- +++ processing catkin package: 'livox_laser_simulation'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/livox_laser_simulation)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found suitable version "1.71.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+-- Found Boost: /usr/include (found suitable version "1.71.0", minimum required is "1.55.0") found components: system filesystem date_time iostreams regex 
+-- The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+** WARNING ** io features related to libusb-1.0 will be disabled
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)
+-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)
+-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)
+-- looking for PCL_COMMON
+-- looking for PCL_KDTREE
+-- looking for PCL_OCTREE
+-- looking for PCL_SEARCH
+-- looking for PCL_SAMPLE_CONSENSUS
+-- looking for PCL_FILTERS
+-- looking for PCL_2D
+-- looking for PCL_GEOMETRY
+-- looking for PCL_IO
+-- looking for PCL_FEATURES
+-- looking for PCL_ML
+-- looking for PCL_SEGMENTATION
+-- looking for PCL_VISUALIZATION
+-- looking for PCL_SURFACE
+-- looking for PCL_REGISTRATION
+-- looking for PCL_KEYPOINTS
+-- looking for PCL_TRACKING
+-- looking for PCL_RECOGNITION
+-- looking for PCL_STEREO
+-- looking for PCL_APPS
+-- looking for PCL_IN_HAND_SCANNER
+-- looking for PCL_POINT_CLOUD_EDITOR
+-- looking for PCL_OUTOFCORE
+-- looking for PCL_PEOPLE
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- livox_laser_simulation: 2 messages, 0 services
+-- +++ processing catkin package: 'realsense_gazebo_plugin'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/realsense_gazebo_plugin)
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found suitable version "1.71.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- +++ processing catkin package: 'soccer_robot'
+-- ==> add_subdirectory(soccer_robot)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/truth_adapter.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/scene_setup.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/leg_odometry.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/visual_localizer.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/pose_ekf.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/ball_kicker.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/referee.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_robot/scripts/record_match.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_robot
+-- +++ processing catkin package: 'soccer_vision'
+-- ==> add_subdirectory(soccer_vision)
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/collect_images.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/annotate.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/prepare_dataset.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/record_video.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/detect_ros.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/collect_reference.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/collect_live_reference.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- Installing devel-space wrapper /home/cloud/robot/6/robocup_soccer/src/soccer_vision/scripts/check_dataset.py to /home/cloud/robot/6/robocup_soccer/devel/lib/soccer_vision
+-- +++ processing catkin package: 'unitree_legged_msgs'
+-- ==> add_subdirectory(robocup_g1/unitree_ros_to_real/unitree_legged_msgs)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+-- unitree_legged_msgs: 12 messages, 0 services
+-- +++ processing catkin package: 'unitree_legged_control'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/unitree_legged_control)
+-- +++ processing catkin package: 'g1_12dof_description'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/robots/g1_12dof_description)
+-- +++ processing catkin package: 'unitree_controller'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/unitree_controller)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- +++ processing catkin package: 'unitree_gazebo'
+-- ==> add_subdirectory(robocup_g1/unitree_ros/unitree_gazebo)
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Searching for dependencies of ignition-math6
+-- Looking for OGRE...
+-- Found Ogre Ghadamon (1.9.0)
+-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+-- Looking for OGRE_Paging...
+-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+-- Looking for OGRE_Terrain...
+-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+-- Looking for OGRE_Property...
+-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+-- Looking for OGRE_RTShaderSystem...
+-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+-- Looking for OGRE_Volume...
+-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+-- Looking for OGRE_Overlay...
+-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-transport8 -- found version 8.5.0
+-- Searching for dependencies of ignition-transport8
+-- Config-file not installed for ZeroMQ -- checking for pkg-config
+-- Checking for module 'libzmq >= 4'
+--   Found libzmq , version 4.3.2
+-- Checking for module 'uuid'
+--   Found uuid, version 2.34.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Searching for dependencies of ignition-msgs5
+-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Checking for module 'tinyxml2'
+--   Found tinyxml2, version 6.2.0
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Searching for dependencies of ignition-common3
+-- Looking for dlfcn.h - found
+-- Looking for libdl - found
+-- Searching for <ignition-common3> component [graphics]
+-- Looking for ignition-common3-graphics -- found version 3.17.0
+-- Searching for dependencies of ignition-common3-graphics
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-fuel_tools4 -- found version 4.9.1
+-- Searching for dependencies of ignition-fuel_tools4
+-- Checking for module 'jsoncpp'
+--   Found jsoncpp, version 1.7.4
+-- Checking for module 'yaml-0.1'
+--   Found yaml-0.1, version 0.2.2
+-- Checking for module 'libzip'
+--   Found libzip, version 1.5.1
+-- Looking for ignition-common3 -- found version 3.17.0
+-- Looking for ignition-math6 -- found version 6.15.1
+-- Looking for ignition-msgs5 -- found version 5.11.0
+-- +++ processing catkin package: 'unitree_guide'
+-- ==> add_subdirectory(robocup_g1/unitree_guide)
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0")  
+WARNING: package 'gazebo_ros' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+WARNING: package 'gazebo_msgs' is deprecated (This package has been deprecated as of January 2025 with Gazebo classic 11 reaching
+      end-of-life. Users are highly encouraged to migrate to the new Gazebo
+      using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration))
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/cloud/robot/6/robocup_soccer/build
+[  0%] Built target tf_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target pcl_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomMsg
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target _livox_laser_simulation_generate_messages_check_deps_CustomPoint
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target tf_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target tf_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  1%] Built target livox_laser_simulation_generate_messages_nodejs
+[  1%] Built target geometry_msgs_generate_messages_nodejs
+[  1%] Built target geometry_msgs_generate_messages_cpp
+[  1%] Built target tf2_msgs_generate_messages_py
+[  1%] Built target tf_generate_messages_lisp
+[  1%] Built target roscpp_generate_messages_lisp
+[  1%] Built target actionlib_generate_messages_lisp
+[  1%] Built target rosgraph_msgs_generate_messages_py
+[  3%] Built target livox_laser_simulation_generate_messages_py
+[  3%] Built target actionlib_generate_messages_eus
+[  3%] Built target rosgraph_msgs_generate_messages_cpp
+[  3%] Built target actionlib_msgs_generate_messages_cpp
+[  3%] Built target actionlib_generate_messages_py
+[  3%] Built target tf_generate_messages_py
+[  3%] Built target actionlib_msgs_generate_messages_nodejs
+[  3%] Built target std_msgs_generate_messages_eus
+[  3%] Built target actionlib_msgs_generate_messages_lisp
+[  3%] Built target tf2_msgs_generate_messages_lisp
+[  3%] Built target pcl_msgs_generate_messages_nodejs
+[  3%] Built target pcl_msgs_generate_messages_lisp
+[  3%] Built target tf2_msgs_generate_messages_nodejs
+[  3%] Built target pcl_msgs_generate_messages_py
+[  3%] Built target actionlib_generate_messages_nodejs
+[  3%] Built target pcl_msgs_generate_messages_eus
+[  6%] Built target livox_laser_simulation_generate_messages_cpp
+[  7%] Built target livox_laser_simulation_generate_messages_eus
+[  7%] Built target gazebo_msgs_generate_messages_lisp
+[  7%] Built target gazebo_msgs_generate_messages_cpp
+[  7%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  7%] Built target std_srvs_generate_messages_lisp
+[  7%] Built target std_srvs_generate_messages_py
+[  7%] Built target dynamic_reconfigure_generate_messages_lisp
+[  7%] Built target dynamic_reconfigure_generate_messages_py
+[  7%] Built target dynamic_reconfigure_gencfg
+[  7%] Built target gazebo_ros_gencfg
+[  7%] Built target std_srvs_generate_messages_nodejs
+[  7%] Built target dynamic_reconfigure_generate_messages_eus
+[  7%] Built target std_srvs_generate_messages_eus
+[  7%] Built target trajectory_msgs_generate_messages_cpp
+[  7%] Built target gazebo_msgs_generate_messages_eus
+[  7%] Built target trajectory_msgs_generate_messages_eus
+[  7%] Built target gazebo_msgs_generate_messages_nodejs
+[  7%] Built target std_srvs_generate_messages_cpp
+[  7%] Built target trajectory_msgs_generate_messages_nodejs
+[  7%] Built target trajectory_msgs_generate_messages_py
+[  7%] Built target gazebo_msgs_generate_messages_py
+[  7%] Built target dynamic_reconfigure_generate_messages_cpp
+[  7%] Built target trajectory_msgs_generate_messages_lisp
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_MoveCmd
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_MotorCmd
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_LowState
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_HighState
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_IMU
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_Cartesian
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_HighCmd
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_BmsState
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_BmsCmd
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_MotorState
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_LED
+[  7%] Built target _unitree_legged_msgs_generate_messages_check_deps_LowCmd
+[  7%] Built target controller_manager_msgs_generate_messages_cpp
+[  8%] Built target unitree_external_force
+[  8%] Built target controller_manager_msgs_generate_messages_lisp
+[  8%] Built target controller_manager_msgs_generate_messages_nodejs
+[  9%] Built target unitree_move_kinetic
+[  9%] Built target controller_manager_msgs_generate_messages_eus
+[  9%] Built target controller_manager_msgs_generate_messages_py
+[ 33%] Built target yaml-cpp
+[ 43%] Built target unitree_legged_msgs_generate_messages_py
+[ 44%] Built target livox_laser_simulation_generate_messages_lisp
+[ 52%] Built target unitree_legged_msgs_generate_messages_cpp
+[ 62%] Built target unitree_legged_msgs_generate_messages_eus
+[ 70%] Built target unitree_legged_msgs_generate_messages_lisp
+[ 72%] Built target realsense_gazebo_plugin
+[ 81%] Built target unitree_legged_msgs_generate_messages_nodejs
+[ 81%] Built target livox_laser_simulation_generate_messages
+[ 81%] Built target unitree_legged_msgs_gencpp
+[ 81%] Built target unitree_legged_msgs_generate_messages
+[ 83%] Built target livox_laser_simulation
+[ 90%] Built target junior_ctrl
+[ 91%] Built target unitreeFootContactPlugin
+[ 92%] Built target unitreeDrawForcePlugin
+[ 94%] Built target unitree_legged_control
+[ 96%] Built target unitree_controller
+[ 97%] Built target unitree_servo
+[100%] Built target pose_publisher
+Base path: /home/cloud/robot/6/robocup_soccer
+Source space: /home/cloud/robot/6/robocup_soccer/src
+Build space: /home/cloud/robot/6/robocup_soccer/build
+Devel space: /home/cloud/robot/6/robocup_soccer/devel
+Install space: /home/cloud/robot/6/robocup_soccer/install
+####
+#### Running command: "make cmake_check_build_system" in "/home/cloud/robot/6/robocup_soccer/build"
+####
+####
+#### Running command: "make -j6" in "/home/cloud/robot/6/robocup_soccer/build"
+####

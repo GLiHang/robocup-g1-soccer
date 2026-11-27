@@ -1,0 +1,193 @@
+xacro: in-order processing became default in ROS Melodic. You can drop the option.
+[WARN] [1792551786.717142378]: The root link pelvis has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[INFO] [1792551787.843902, 0.000000]: 足球初始位置设置完成：-0.50 0.20
+[INFO] [1792551786.993462705]: Finished loading Gazebo ROS API Plugin.
+[INFO] [1792551786.994740094]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...
+[INFO] [1792551787.796325735]: waitForService: Service [/gazebo/set_physics_properties] is now available.
+[INFO] [1792551787.808494508]: Physics dynamic reconfigure ready.
+[INFO] [1792551789.759444338]: Camera Plugin: The 'robotNamespace' param did not exit
+[INFO] [1792551789.762653985]: Camera Plugin (ns = )  <tf_prefix_>, set to ""
+[INFO] [1792551790.377725517]: <initialOrientationAsReference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[INFO] [1792551790.377765633]: <robotNamespace> set to: //
+[INFO] [1792551790.377771824]: <topicName> set to: pelvis_imu
+[INFO] [1792551790.377776233]: <frameName> set to: imu_link
+[INFO] [1792551790.377787544]: <updateRateHZ> set to: 1000
+[INFO] [1792551790.377793665]: <gaussianNoise> set to: 0
+[INFO] [1792551790.377807461]: <xyzOffset> set to: 0 0 0
+[INFO] [1792551790.377820005]: <rpyOffset> set to: 0 -0 0
+[INFO] [1792551790.383821115]: <initialOrientationAsReference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[INFO] [1792551790.383831375]: <robotNamespace> set to: //
+[INFO] [1792551790.383835863]: <topicName> set to: /livox/imu
+[INFO] [1792551790.383840061]: <frameName> set to: imu_link
+[INFO] [1792551790.383848166]: <updateRateHZ> set to: 200
+[INFO] [1792551790.383852785]: <gaussianNoise> set to: 0
+[INFO] [1792551790.383859277]: <xyzOffset> set to: 0 0 0
+[INFO] [1792551790.383866571]: <rpyOffset> set to: 0 -0 0
+[INFO] [1792551790.387742389]: load csv file name:/home/cloud/robot/6/robocup_soccer/src/robocup_g1/unitree_ros/livox_laser_simulation/src/../scan_mode/mid360-real-centr.csv
+cannot convert str:
+data size:800000
+[INFO] [1792551786.932067, 0.000000]: Loading model XML from ros parameter robot_description
+[INFO] [1792551786.938422, 0.000000]: Waiting for service /gazebo/spawn_urdf_model
+[INFO] [1792551787.842186, 0.000000]: Calling service /gazebo/spawn_urdf_model
+[INFO] [1792551790.015651, 0.000000]: Spawn status: SpawnModel: Successfully spawned entity
+[INFO] [1792551790.017026, 0.000000]: Waiting for service /gazebo/set_model_configuration
+[INFO] [1792551790.019797, 0.000000]: temporary hack to **fix** the -J joint position option (issue #93), sleeping for 1 second to avoid race condition.
+[INFO] [1792551791.021801, 0.000000]: Calling service /gazebo/set_model_configuration
+[INFO] [1792551791.026131, 0.000000]: Set model configuration status: SetModelConfiguration: success
+[INFO] [1792551790.750375715]: ros topic name:/livox/lidar
+[INFO] [1792551790.750400482]: ros frame id: mid360_link
+[INFO] [1792551790.761942698]: scan info size:800000
+[INFO] [1792551790.762320248]: sample:20000
+[INFO] [1792551790.762327822]: downsample:8
+[INFO] [1792551790.762332300]: publish_pointcloud_type: 2
+[INFO] [1792551791.127869039]: Loading gazebo_ros_control plugin
+[INFO] [1792551791.127921828]: Starting gazebo_ros_control plugin in namespace: /g1_12dof_gazebo
+[INFO] [1792551791.128481409]: gazebo_ros_control plugin is waiting for model URDF in parameter [/robot_description] on the ROS param server.
+[INFO] [1792551791.246573479]: Loaded gazebo_ros_control.
+[INFO] [1792551791.249568715]: Realsense Gazebo ROS plugin loading.
+
+RealSensePlugin: The realsense_camera plugin is attach to model g1_12dof_gazebo
+[INFO] [1792551791.291876179]: Realsense Gazebo ROS plugin loading.
+
+RealSensePlugin: The realsense_camera plugin is attach to model g1_12dof_gazebo
+[WARN] [1792551836.970266, 20.816000]: Controller Spawner error while taking down controllers: transport error completing service call: unable to receive data from sender, check sender's logs for details
+[INFO] [1792551786.924645, 0.000000]: Controller Spawner: Waiting for service controller_manager/load_controller
+[INFO] [1792551791.445554, 0.000000]: Controller Spawner: Waiting for service controller_manager/switch_controller
+[INFO] [1792551791.447626, 0.000000]: Controller Spawner: Waiting for service controller_manager/unload_controller
+[INFO] [1792551791.449735, 0.000000]: Loading controller: joint_state_controller
+[INFO] [1792551791.455922, 0.000000]: Loading controller: left_hip_pitch_controller
+[INFO] [1792551791.466202, 0.000000]: Loading controller: left_hip_roll_controller
+[INFO] [1792551791.472623, 0.000000]: Loading controller: left_hip_yaw_controller
+[INFO] [1792551791.478647, 0.000000]: Loading controller: left_knee_controller
+[INFO] [1792551791.486341, 0.000000]: Loading controller: left_ankle_pitch_controller
+[INFO] [1792551791.494141, 0.000000]: Loading controller: left_ankle_roll_controller
+[INFO] [1792551791.499328, 0.000000]: Loading controller: right_hip_pitch_controller
+[INFO] [1792551791.508204, 0.000000]: Loading controller: right_hip_roll_controller
+[INFO] [1792551791.516892, 0.000000]: Loading controller: right_hip_yaw_controller
+[INFO] [1792551791.523463, 0.000000]: Loading controller: right_knee_controller
+[INFO] [1792551791.532301, 0.000000]: Loading controller: right_ankle_pitch_controller
+[INFO] [1792551791.538549, 0.000000]: Loading controller: right_ankle_roll_controller
+[INFO] [1792551791.545339, 0.000000]: Controller Spawner: Loaded controllers: joint_state_controller, left_hip_pitch_controller, left_hip_roll_controller, left_hip_yaw_controller, left_knee_controller, left_ankle_pitch_controller, left_ankle_roll_controller, right_hip_pitch_controller, right_hip_roll_controller, right_hip_yaw_controller, right_knee_controller, right_ankle_pitch_controller, right_ankle_roll_controller
+[INFO] [1792551800.634076, 0.001000]: Started controllers: joint_state_controller, left_hip_pitch_controller, left_hip_roll_controller, left_hip_yaw_controller, left_knee_controller, left_ankle_pitch_controller, left_ankle_roll_controller, right_hip_pitch_controller, right_hip_roll_controller, right_hip_yaw_controller, right_knee_controller, right_ankle_pitch_controller, right_ankle_roll_controller
+[INFO] [1792551821.886846, 20.811000]: Shutting down spawner. Stopping and unloading controllers...
+[INFO] [1792551821.888608, 20.813000]: Stopping all controllers...
+[31m[gazebo-2] escalating to SIGTERM[0m
+[31m[g1_12dof_gazebo/controller_spawner-4] escalating to SIGTERM[0m
+... logging to /home/cloud/.ros/log/f008e81c-ccfb-11f1-802c-7f1f8b1f3704/roslaunch-cloud-JIAOLONG-Series-70268.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/home/cloud/robot/6/robocup_soccer/src/soccer_robot/launch/simulation.launch
+[1mstarted roslaunch server http://cloud-JIAOLONG-Series:38425/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /g1_12dof_gazebo/joint_state_controller/publish_rate: 1000
+ * /g1_12dof_gazebo/joint_state_controller/type: joint_state_contr...
+ * /g1_12dof_gazebo/left_ankle_pitch_controller/joint: left_ankle_pitch_...
+ * /g1_12dof_gazebo/left_ankle_pitch_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/left_ankle_pitch_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/left_ankle_pitch_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/left_ankle_pitch_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/left_ankle_roll_controller/joint: left_ankle_roll_j...
+ * /g1_12dof_gazebo/left_ankle_roll_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/left_ankle_roll_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/left_ankle_roll_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/left_ankle_roll_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/left_hip_pitch_controller/joint: left_hip_pitch_joint
+ * /g1_12dof_gazebo/left_hip_pitch_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/left_hip_pitch_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/left_hip_pitch_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/left_hip_pitch_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/left_hip_roll_controller/joint: left_hip_roll_joint
+ * /g1_12dof_gazebo/left_hip_roll_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/left_hip_roll_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/left_hip_roll_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/left_hip_roll_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/left_hip_yaw_controller/joint: left_hip_yaw_joint
+ * /g1_12dof_gazebo/left_hip_yaw_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/left_hip_yaw_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/left_hip_yaw_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/left_hip_yaw_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/left_knee_controller/joint: left_knee_joint
+ * /g1_12dof_gazebo/left_knee_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/left_knee_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/left_knee_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/left_knee_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/right_ankle_pitch_controller/joint: right_ankle_pitch...
+ * /g1_12dof_gazebo/right_ankle_pitch_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/right_ankle_pitch_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/right_ankle_pitch_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/right_ankle_pitch_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/right_ankle_roll_controller/joint: right_ankle_roll_...
+ * /g1_12dof_gazebo/right_ankle_roll_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/right_ankle_roll_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/right_ankle_roll_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/right_ankle_roll_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/right_hip_pitch_controller/joint: right_hip_pitch_j...
+ * /g1_12dof_gazebo/right_hip_pitch_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/right_hip_pitch_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/right_hip_pitch_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/right_hip_pitch_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/right_hip_roll_controller/joint: right_hip_roll_joint
+ * /g1_12dof_gazebo/right_hip_roll_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/right_hip_roll_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/right_hip_roll_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/right_hip_roll_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/right_hip_yaw_controller/joint: right_hip_yaw_joint
+ * /g1_12dof_gazebo/right_hip_yaw_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/right_hip_yaw_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/right_hip_yaw_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/right_hip_yaw_controller/type: unitree_legged_co...
+ * /g1_12dof_gazebo/right_knee_controller/joint: right_knee_joint
+ * /g1_12dof_gazebo/right_knee_controller/pid/d: 5.0
+ * /g1_12dof_gazebo/right_knee_controller/pid/i: 0.0
+ * /g1_12dof_gazebo/right_knee_controller/pid/p: 100.0
+ * /g1_12dof_gazebo/right_knee_controller/type: unitree_legged_co...
+ * /gazebo/enable_ros_network: True
+ * /robot_description: <?xml version="1....
+ * /robot_name: g1_12dof
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /soccer/ball_x: -0.5
+ * /soccer/ball_y: 0.2
+ * /soccer/initial_x: -2.5
+ * /soccer/initial_y: 0.0
+ * /soccer/initial_yaw: 0.0
+ * /use_sim_time: True
+
+NODES
+  /
+    gazebo (gazebo_ros/gzserver)
+    robot_state_publisher (robot_state_publisher/robot_state_publisher)
+    soccer_scene_setup (soccer_robot/scene_setup.py)
+    urdf_spawner (gazebo_ros/spawn_model)
+  /g1_12dof_gazebo/
+    controller_spawner (controller_manager/spawner)
+
+auto-starting new master
+[1mprocess[master]: started with pid [70278][0m
+[1mROS_MASTER_URI=http://localhost:11481[0m
+]2;/home/cloud/robot/6/robocup_soccer/src/soccer_robot/launch/simulation.launch http://localhost:11481
+[1msetting /run_id to f008e81c-ccfb-11f1-802c-7f1f8b1f3704[0m
+[1mprocess[rosout-1]: started with pid [70290][0m
+started core service [/rosout]
+[1mprocess[gazebo-2]: started with pid [70297][0m
+[1mprocess[urdf_spawner-3]: started with pid [70299][0m
+[1mprocess[g1_12dof_gazebo/controller_spawner-4]: started with pid [70303][0m
+[1mprocess[robot_state_publisher-5]: started with pid [70304][0m
+[1mprocess[soccer_scene_setup-6]: started with pid [70305][0m
+[1m[soccer_scene_setup-6] process has finished cleanly
+log file: /home/cloud/.ros/log/f008e81c-ccfb-11f1-802c-7f1f8b1f3704/soccer_scene_setup-6*.log[0m
+[1m[urdf_spawner-3] process has finished cleanly
+log file: /home/cloud/.ros/log/f008e81c-ccfb-11f1-802c-7f1f8b1f3704/urdf_spawner-3*.log[0m
+[robot_state_publisher-5] killing on exit
+[g1_12dof_gazebo/controller_spawner-4] killing on exit
+[gazebo-2] killing on exit
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

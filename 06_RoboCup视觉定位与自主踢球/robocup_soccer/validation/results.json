@@ -1,0 +1,146 @@
+{
+  "cases": [
+    {
+      "name": "truth_default_final",
+      "final": "GOAL",
+      "attempts": 1,
+      "contacts": 2,
+      "goal": {
+        "type": "GOAL",
+        "stamp": 16.713,
+        "crossing": [
+          4.61,
+          -0.45447851871821626,
+          0.1099999999915634
+        ],
+        "velocity": [
+          1.1370958638725308,
+          -0.14547257712491077,
+          8.436464214722772e-11
+        ],
+        "foot_contacts": 2,
+        "elapsed": 15.671000000000001
+      }
+    },
+    {
+      "name": "truth_right_toe",
+      "final": "GOAL",
+      "attempts": 1,
+      "contacts": 1,
+      "goal": {
+        "type": "GOAL",
+        "stamp": 20.123,
+        "crossing": [
+          4.61,
+          -0.2147651475681115,
+          0.1099999999915634
+        ],
+        "velocity": [
+          0.8859546469566236,
+          0.015975246502413346,
+          8.436464214722772e-11
+        ],
+        "foot_contacts": 1,
+        "elapsed": 19.09
+      }
+    },
+    {
+      "name": "vision_no_ekf",
+      "final": "GOAL",
+      "attempts": 1,
+      "contacts": 2,
+      "goal": {
+        "type": "GOAL",
+        "stamp": 18.648,
+        "crossing": [
+          4.61,
+          -0.053604453470988425,
+          0.1099999999915634
+        ],
+        "velocity": [
+          1.2518826912860042,
+          -0.062197082670897616,
+          8.436464214722772e-11
+        ],
+        "foot_contacts": 2,
+        "elapsed": 15.407
+      },
+      "vision": {
+        "samples": 78,
+        "xy_median_m": 0.02559564043224264,
+        "xy_95_m": 0.054118984993669905,
+        "yaw_median_rad": 0.007811771927393306
+      }
+    },
+    {
+      "name": "vision_left_final",
+      "final": "GOAL",
+      "attempts": 1,
+      "contacts": 2,
+      "goal": {
+        "type": "GOAL",
+        "stamp": 23.384,
+        "crossing": [
+          4.61,
+          -0.7422327648252665,
+          0.1099999999915634
+        ],
+        "velocity": [
+          0.889314391568455,
+          -0.20012148192765347,
+          8.436464214722772e-11
+        ],
+        "foot_contacts": 2,
+        "elapsed": 22.343
+      },
+      "vision": {
+        "samples": 113,
+        "xy_median_m": 0.01799803472105661,
+        "xy_95_m": 0.048578489009653045,
+        "yaw_median_rad": 0.005817739416012782
+      },
+      "ekf": {
+        "samples": 113,
+        "xy_median_m": 0.01954919298456411,
+        "xy_95_m": 0.04467689042519113,
+        "yaw_median_rad": 0.003556251033772384
+      }
+    },
+    {
+      "name": "relative_final",
+      "final": "GOAL",
+      "attempts": 1,
+      "contacts": 2,
+      "goal": {
+        "type": "GOAL",
+        "stamp": 16.139,
+        "crossing": [
+          4.61,
+          -0.5046963418761178,
+          0.1099999999915634
+        ],
+        "velocity": [
+          1.2845412918406107,
+          -0.17944630343428106,
+          8.436464214722772e-11
+        ],
+        "foot_contacts": 2,
+        "elapsed": 15.091
+      },
+      "vision": {
+        "samples": 76,
+        "xy_median_m": 0.025440275814783253,
+        "xy_95_m": 0.05687553466750772,
+        "yaw_median_rad": 0.006501223933708172
+      }
+    }
+  ],
+  "runtime_checks": {
+    "cancel_stops": true,
+    "pause_stops": true,
+    "pause_wall_seconds": 0.3610547919997771,
+    "paused_start_rejected": true
+  },
+  "scope": "Single observed run per case, not a statistical success-rate claim. Vision and relative controllers do not use Gazebo pose for navigation.",
+  "goal_test": "Ball center crosses x=4.61, with radius 0.11, within the clear goal opening."
+}

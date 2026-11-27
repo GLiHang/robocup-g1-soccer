@@ -1,0 +1,16 @@
+STATE {'state': 'IDLE', 'active': False, 'mode': 'truth', 'attempts': 0, 'foot_contact': False}
+STATE {'state': 'APPROACH', 'active': True, 'mode': 'truth', 'attempts': 0, 'foot_contact': False, 'ball_body': [2.3465198933931544, -0.08950286106116168], 'position_error': [1.900348007109634, -0.23960498593021617], 'heading_error': 0.538588631686256, 'detour': False}
+POSITION [1.233, [-2.2609361857281773, 0.8393097412961085, -0.4871601643222282], [-0.2, -0.3, 0.1099999999915634], 0.7504065560749414, 0.0]
+POSITION [4.226, [-1.5334085318160924, 0.6297154620757254, 0.08834600796486089], [-0.2, -0.3, 0.1099999999915634], 0.7544442781189529, 0.0]
+POSITION [7.216, [-0.7742931606503619, 0.4395957428538245, 0.08055917453975274], [-0.2, -0.3, 0.1099999999915634], 0.7496962598128796, 0.0]
+POSITION [10.212, [-0.7155680923629567, 0.1938662907941083, 0.050430959901938126], [-0.2, -0.3, 0.1099999999915634], 0.7547040211465561, 0.0]
+POSITION [13.21, [-0.6868267706008061, -0.19432258450954193, 0.057413666291680335], [-0.2, -0.3, 0.1099999999915634], 0.7490985620352167, 0.0]
+STATE {'state': 'ALIGN', 'active': True, 'mode': 'truth', 'attempts': 0, 'foot_contact': False, 'ball_body': [0.48059299449445825, -0.12375090235237328], 'position_error': [0.019920273729500185, -0.026897175821015668], 'heading_error': 0.006834700648733892, 'detour': False}
+STATE {'state': 'KICK', 'active': True, 'mode': 'truth', 'attempts': 1, 'foot_contact': False, 'ball_body': [0.4830174008731223, -0.10935111916735112], 'position_error': [0.022838978606044467, -0.010175418112188235], 'heading_error': 0.0017916062893897147, 'detour': False}
+EVENT {'type': 'FOOT_CONTACT', 'stamp': 14.729, 'collisions': 'soccer_ball::ball::collision g1_12dof_gazebo::right_ankle_roll_link::right_ankle_roll_link_fixed_joint_lump__soccer_toe_collision_collision_4', 'force': [385.142515318952, -10.580534735595792, 68.95351525456324]}
+STATE {'state': 'VERIFY', 'active': True, 'mode': 'truth', 'attempts': 1, 'foot_contact': True}
+POSITION [16.208, [0.15312987538277176, -0.13374984883090527, -0.018085359188878415], [1.1438116649223269, -0.27726633006867357, 0.1099999999915634], 0.7532589888687271, 0.886098665479668]
+POSITION [19.204, [0.1526883946170006, -0.05151211678026275, -0.29256788646935594], [3.7981317872048157, -0.22940449154742615, 0.1099999999915634], 0.7510375166788715, 0.886098665479668]
+EVENT {'type': 'GOAL', 'stamp': 20.123, 'crossing': [4.61, -0.2147651475681115, 0.1099999999915634], 'velocity': [0.8859546469566236, 0.015975246502413346, 8.436464214722772e-11], 'foot_contacts': 1, 'elapsed': 19.09}
+STATE {'state': 'GOAL', 'active': False, 'mode': 'truth', 'attempts': 1, 'foot_contact': True}
+FINAL {'state': 'GOAL', 'active': False, 'mode': 'truth', 'attempts': 1, 'foot_contact': True} contacts 1

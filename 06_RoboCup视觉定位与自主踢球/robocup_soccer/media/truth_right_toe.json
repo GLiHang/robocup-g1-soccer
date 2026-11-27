@@ -1,0 +1,80 @@
+[
+  {
+    "stamp": 0.512,
+    "state": "IDLE",
+    "active": false,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false
+  },
+  {
+    "stamp": 1.072,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      2.3465198933931544,
+      -0.08950286106116168
+    ],
+    "position_error": [
+      1.900348007109634,
+      -0.23960498593021617
+    ],
+    "heading_error": 0.538588631686256,
+    "detour": false
+  },
+  {
+    "stamp": 13.25,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "truth",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.48059299449445825,
+      -0.12375090235237328
+    ],
+    "position_error": [
+      0.019920273729500185,
+      -0.026897175821015668
+    ],
+    "heading_error": 0.006834700648733892,
+    "detour": false
+  },
+  {
+    "stamp": 13.609,
+    "state": "KICK",
+    "active": true,
+    "mode": "truth",
+    "attempts": 1,
+    "foot_contact": false,
+    "ball_body": [
+      0.4830174008731223,
+      -0.10935111916735112
+    ],
+    "position_error": [
+      0.022838978606044467,
+      -0.010175418112188235
+    ],
+    "heading_error": 0.0017916062893897147,
+    "detour": false
+  },
+  {
+    "stamp": 14.979,
+    "state": "VERIFY",
+    "active": true,
+    "mode": "truth",
+    "attempts": 1,
+    "foot_contact": true
+  },
+  {
+    "stamp": 20.145,
+    "state": "GOAL",
+    "active": false,
+    "mode": "truth",
+    "attempts": 1,
+    "foot_contact": true
+  }
+]

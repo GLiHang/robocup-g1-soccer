@@ -1,0 +1,116 @@
+[
+  {
+    "stamp": 2.714,
+    "state": "CANCELLED",
+    "active": false,
+    "mode": "vision",
+    "attempts": 0,
+    "foot_contact": false
+  },
+  {
+    "stamp": 3.287,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "vision",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      1.8969165997221031,
+      0.6877152271217128
+    ],
+    "position_error": [
+      1.4262668373716683,
+      0.6782917882866106
+    ],
+    "heading_error": 0.2340801983782918,
+    "detour": false
+  },
+  {
+    "stamp": 12.539,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "vision",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.41976982722078265,
+      -0.08102068368961363
+    ],
+    "position_error": [
+      -0.04166946601098314,
+      0.012112439643432156
+    ],
+    "heading_error": 0.01490439923487294,
+    "detour": false
+  },
+  {
+    "stamp": 12.59,
+    "state": "APPROACH",
+    "active": true,
+    "mode": "vision",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.4345211398621329,
+      -0.06420547315924909
+    ],
+    "position_error": [
+      -0.0269760304718586,
+      0.02864043021682293
+    ],
+    "heading_error": 0.015526803829425423,
+    "detour": false
+  },
+  {
+    "stamp": 12.796,
+    "state": "ALIGN",
+    "active": true,
+    "mode": "vision",
+    "attempts": 0,
+    "foot_contact": false,
+    "ball_body": [
+      0.4479760799049458,
+      -0.0753444044160141
+    ],
+    "position_error": [
+      -0.012999710937655876,
+      0.020056435501871292
+    ],
+    "heading_error": 0.00998749781963743,
+    "detour": false
+  },
+  {
+    "stamp": 13.161,
+    "state": "KICK",
+    "active": true,
+    "mode": "vision",
+    "attempts": 1,
+    "foot_contact": false,
+    "ball_body": [
+      0.45227425475483,
+      -0.10889766899622867
+    ],
+    "position_error": [
+      -0.0085469195438487,
+      -0.012752750680246333
+    ],
+    "heading_error": 0.008373089734936404,
+    "detour": false
+  },
+  {
+    "stamp": 14.537,
+    "state": "VERIFY",
+    "active": true,
+    "mode": "vision",
+    "attempts": 1,
+    "foot_contact": false
+  },
+  {
+    "stamp": 18.655,
+    "state": "GOAL",
+    "active": false,
+    "mode": "vision",
+    "attempts": 1,
+    "foot_contact": true
+  }
+]

@@ -1,0 +1,28 @@
+<launch>
+  <arg name="scenario" default="default"/>
+  <arg name="gui" default="true"/>
+  <arg name="robot_x" default="$(eval {'default':-2.5,'left':-2.8,'right':-2.2}[arg('scenario')])"/>
+  <arg name="robot_y" default="$(eval {'default':0.0,'left':-0.6,'right':0.9}[arg('scenario')])"/>
+  <arg name="robot_yaw" default="$(eval {'default':0.0,'left':0.5,'right':-0.4}[arg('scenario')])"/>
+  <arg name="ball_x" default="$(eval {'default':-0.5,'left':-0.6,'right':-0.2}[arg('scenario')])"/>
+  <arg name="ball_y" default="$(eval {'default':0.2,'left':0.4,'right':-0.3}[arg('scenario')])"/>
+  <param name="/soccer/initial_x" value="$(arg robot_x)"/>
+  <param name="/soccer/initial_y" value="$(arg robot_y)"/>
+  <param name="/soccer/initial_yaw" value="$(arg robot_yaw)"/>
+  <param name="/soccer/ball_x" value="$(arg ball_x)"/>
+  <param name="/soccer/ball_y" value="$(arg ball_y)"/>
+  <include file="$(find unitree_guide)/launch/gazebo.launch">
+    <arg name="world" value="$(find soccer_vision)/worlds/soccer.world"/>
+    <arg name="extra_model_path" value="$(find soccer_vision)/models"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="spawn_x" value="$(arg robot_x)"/>
+    <arg name="spawn_y" value="$(arg robot_y)"/>
+    <arg name="spawn_yaw" value="$(arg robot_yaw)"/>
+    <arg name="spawn_z" value="0.76"/>
+    <arg name="unpause" value="false"/>
+    <arg name="enable_cameras" value="true"/>
+    <arg name="lidar_downsample" value="8"/>
+    <arg name="initial_joints" value="-J left_hip_pitch_joint -0.3 -J left_knee_joint 0.6 -J left_ankle_pitch_joint -0.3 -J right_hip_pitch_joint -0.3 -J right_knee_joint 0.6 -J right_ankle_pitch_joint -0.3"/>
+  </include>
+  <node pkg="soccer_robot" type="scene_setup.py" name="soccer_scene_setup" output="screen"/>
+</launch>

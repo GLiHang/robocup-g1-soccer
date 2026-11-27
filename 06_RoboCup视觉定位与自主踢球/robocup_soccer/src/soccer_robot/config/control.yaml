@@ -1,0 +1,11 @@
+stand_off: 0.46
+approach_speed: 0.27
+kick_speed: 0.65
+kick_duration: 1.35
+maximum_attempts: 3
+mission_timeout: 150.0
+target_goal_x: 4.5
+target_goal_y: 0.0
+
+# Place the ball on the right toe centerline to avoid glancing inner-edge contact.
+foot_offset: 0.10
